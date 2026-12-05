@@ -556,7 +556,8 @@
             ],
             "x": "year",
             "y": "revenue_billions",
-            "tip": false
+            "tip": false,
+            "text": "label"
           }
         ]
       }
@@ -580,7 +581,11 @@
         "y": {
           "grid": true,
           "tickFormat": "~s",
-          "label": "Revenue per month, $"
+          "label": "Revenue per month, $",
+          "domain": [
+            0,
+            340000000
+          ]
         },
         "marks": [
           {
@@ -609,42 +614,48 @@
             "type": "text",
             "staticData": [
               {
-                "month": "2018-09-01",
-                "revenue": 300000000,
+                "month": "2021-03-01",
+                "revenue": 325000000,
                 "label": "Atlantic City casinos"
               }
             ],
             "x": "month",
             "y": "revenue",
+            "text": "label",
             "stroke": "#8b929d",
+            "textAnchor": "start",
             "tip": false
           },
           {
             "type": "text",
             "staticData": [
               {
-                "month": "2018-09-01",
+                "month": "2019-03-01",
                 "revenue": 75000000,
                 "label": "Online casinos"
               }
             ],
             "x": "month",
             "y": "revenue",
+            "text": "label",
             "stroke": "#111827",
+            "textAnchor": "start",
             "tip": false
           },
           {
             "type": "text",
             "staticData": [
               {
-                "month": "2024-07-01",
-                "revenue": 345000000,
+                "month": "2024-01-01",
+                "revenue": 60000000,
                 "label": "2025: online $2.91bn, casinos $2.89bn"
               }
             ],
             "x": "month",
             "y": "revenue",
+            "text": "label",
             "stroke": "#111827",
+            "textAnchor": "start",
             "tip": false
           }
         ]
