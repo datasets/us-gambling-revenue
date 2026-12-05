@@ -1,0 +1,64 @@
+# Downloads the latest monthly reports from each state gaming regulator (scripts/states/*.py) and rebuilds
+# data/*.csv. Regulators publish the previous month's figures between about the 10th and the 25th, so this runs
+# on the 26th (UTC). The build runs on the archived files, so a state whose site is down this month keeps its
+# previous data and the rest still update; failed fetches open an issue. The build itself fails, and nothing is
+# committed, if any check breaks (a missing month, an implausible jump, a report that changed shape, a selfcheck).
+name: update
+on:
+  schedule:
+    - cron: "17 7 26 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install openpyxl xlrd
+      - name: Fetch the latest regulator reports
+        id: fetch
+        run: |
+          set +e
+          python3 scripts/fetch.py 2> fetch.log
+          status=$?
+          cat fetch.log
+          echo "failed=$(grep -o 'fetch failed for: .*' fetch.log | sed 's/fetch failed for: //')" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Build CSVs and run checks
+        run: python3 scripts/build.py
+      - name: Run each state's selfcheck
+        run: |
+          cd scripts/states
+          for f in *.py; do
+            m="${f%.py}"
+            PYTHONPATH=..:. python3 -c "import $m; getattr($m, 'selfcheck', lambda: None)()" || exit 1
+          done
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/ datapackage.json
+          git commit -m "Monthly refresh: regulator reports to $(cut -d, -f2 data/revenue-by-state.csv | sort | tail -n 1)"
+          git push
+      - name: Open an issue for states that failed to fetch
+        if: steps.fetch.outputs.failed != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED: ${{ steps.fetch.outputs.failed }}
+        run: |
+          gh issue create --title "Monthly refresh: fetch failed for $FAILED" --body "The monthly refresh could not download reports for: $FAILED. Their previous data were kept; the other states were updated. See the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

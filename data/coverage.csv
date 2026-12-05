@@ -1,0 +1,41 @@
+state,vertical,first_month,last_month,months,source_measure,promos_deducted
+CT,igaming,2021-10,2026-10,61,Online casino gaming win (before promotional deductions),no
+CT,sports,2021-10,2026-10,61,"Sports wagering win, online and retail (before promotional deductions)",no
+DE,casino,2018-01,2026-10,106,Net Proceeds (amount played less amount won): video lottery + table games,unknown
+DE,igaming,2018-01,2026-10,106,"Net Gaming Revenue (total, all platforms)",yes
+DE,sports,2018-06,2026-10,101,"Amount Played (Sports Sales) less Amount Won, before vendor fees",unknown
+IA,casino,2018-01,2026-10,106,Adjusted Gross Revenue (slot + table),yes
+IA,sports,2019-08,2026-10,87,Sports Wagering Net Receipts (handle less payouts),unknown
+IL,casino,2018-01,2026-10,106,Total AGR (Table Game AGR + EGD AGR),unknown
+IL,sports,2020-03,2026-09,79,Handle minus payouts (Completed Events Detail Report),unknown
+IN,casino,2018-01,2026-10,106,"Table Win + EGD/Slot Win (Win, before Free Play)",no
+IN,sports,2019-09,2026-10,86,Sports Wagering Taxable AGR,unknown
+LA,casino,2018-01,2026-10,106,AGR riverboats + GGR land-based + Total AGR racetrack slots (before support deduction),unknown
+LA,sports,2021-10,2026-10,61,Net Proceeds plus Promo Deduct. added back (state's Net Proceeds is after promo deduction),no
+MA,casino,2018-01,2026-10,106,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",unknown
+MA,sports,2023-02,2026-10,45,Accrual Win by Licensee (before promotional deductions),no
+MD,casino,2018-01,2026-10,106,Gross Terminal Revenue (VLT slots) + Table Game Revenue,unknown
+MD,sports,2021-12,2026-10,59,Handle less Prizes Paid (before Promotion Play and Other Deductions),no
+MO,casino,2018-01,2026-10,106,Current Month Adjusted Gross Revenue,unknown
+MO,sports,2025-12,2026-10,11,Total Adjusted Gross Revenue + Free Play + Cost of Promotional Merchandise and Services,no
+MS,casino,2018-01,2026-10,106,Adjusted Gross Gaming Revenue (casinos) less sports Taxable Revenue (sports are included in the casino total),unknown
+MS,sports,2018-11,2026-10,93,Taxable Revenue (retail sports wagering),unknown
+NC,sports,2024-03,2026-10,32,"Gross Wagering Revenue (wagers incl. promotional credits, less winnings)",no
+NE,casino,2022-09,2026-09,49,Total Gross Gaming Revenue less Sports Betting (EGD + ETG + poker + table games),unknown
+NE,sports,2023-06,2026-09,40,Sports Betting (gross gaming revenue),unknown
+NJ,casino,2018-01,2026-10,106,Casino Win,no
+NJ,igaming,2018-01,2026-10,106,Internet Gaming Win,unknown
+NJ,sports,2018-06,2026-10,101,Sports Wagering Revenue; handle: Sports Wagering Handle (completed events),unknown
+NV,casino,2018-01,2026-10,106,"Total Gaming win less Race Book and Sports Pool, Statewide nonrestricted gaming win ($000 in source)",no
+NV,sports,2018-01,2026-10,106,"Sports Pool win, Statewide nonrestricted gaming win ($000 in source)",no
+NY,casino,2018-01,2026-10,106,"Commercial casinos: Slot & ETG GGR + Table Game GGR + Poker Table GGR, plus promotional credits; VLT/VGM: Credits Played less Credits Won (before Free Play Allowance)",no
+NY,sports,2019-07,2026-10,88,Sports Wagering GGR (retail at commercial casinos + Mobile Sports Wagering GGR),no
+OH,casino,2018-01,2026-10,106,"Total Revenue (gross casino revenue, ORC 5753.01; four casinos, excludes racinos)",yes
+OH,sports,2023-01,2026-10,46,Revenue + Promotional (gross receipts - winnings - voided wagers; online + retail),no
+PA,casino,2018-01,2026-10,106,Slots: Gross Terminal Revenue + Promotional Plays (Internal); Tables: Total Table Games Gross Revenue,no
+PA,igaming,2019-07,2026-10,88,Interactive Gross Revenue (slots + banking tables) + poker Revenue (Rake & Tournament Fees),unknown
+PA,sports,2018-11,2026-10,96,Total Sports Wagering Revenue (before Promotional Credits; = Gross Revenue (Taxable) + Promotional Credits),no
+RI,casino,2018-01,2026-10,106,VLT Net Terminal Income (cash in less cash out) + Total Net Table Games Revenue,unknown
+RI,igaming,2024-03,2026-10,32,"Net Gaming Revenue (Wagers less Prizes, accrual; before commissions and expenses)",unknown
+RI,sports,2018-11,2026-10,96,"Book Revenue (Write less Payout, accrual; before commissions and expenses)",unknown
+VA,sports,2021-01,2026-10,70,"Total, Virginia Adjusted Gross Revenues plus noncash winnings (eligible promotions)",no

@@ -1,0 +1,996 @@
+{
+  "id" : "yb54-t38r",
+  "name" : "Schedule of Selected Retail Sports Wagering Data",
+  "assetType" : "dataset",
+  "attribution" : "Department of Consumer Protection",
+  "averageRating" : 0,
+  "category" : "Government",
+  "createdAt" : 1638204356,
+  "description" : "Notes:\n(1) Monthly payments are due to the State by the 15th of the following month.\n(2) The operation of the retail sports wagering began on October 25, 2021.\n(3) Monthly resettlements are wagers where the original settled wager result is modified due to an error or change in result of the underlying event.\n(4) Federal Excise Tax is 0.25% of Net Wagers.\n(5) This amount shall only include coupons and credits issued for use for gaming in the state and redeemed in the State of Connecticut.\n(6) Per Public Act 21-23, from October 2021 – September 2022 the promotional deduction is limited to the lesser of 25% of sports wagering Win/Loss, or actual promotional coupons or credits wagered.  From October 2022 – September 2023 this limit drops to 20%, and to 15% thereafter.\n(7) Payment rate is 13.75% of Gross Gaming Revenue.  Monthly Payment is the greater of the calculated Payment or $0 (if calculated Payment is negative).\n(8) The operation of the retail sports wagering location Connecticut Lottery Corp – XL Center “CLC – XL Center” began September 2023.  All payments received for the CLC – XL Center location are transferred to the Hartford Capital Region Development Authority. \n(9) Payments for CT Lottery Corp includes Arooga and all Sportech sports wagering retail locations.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 4947,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37979611,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1638455728,
+  "publicationGroup" : 18519504,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794601580,
+  "rowsUpdatedBy" : "cbjj-a2af",
+  "tableId" : 18522084,
+  "totalTimesRated" : 0,
+  "viewCount" : 3205,
+  "viewLastModified" : 1794601579,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1638393897,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4259345,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1638393897,
+    "targetAudience" : "public",
+    "workflowId" : 2184,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1638393897,
+      "failureCount" : 0,
+      "startedAt" : 1638393897,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "v5fn-ud69",
+      "displayName" : "jasoncohen"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 552461943,
+    "name" : "Licensee",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "licensee",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140147431,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "CT Lottery Corp",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CT Lottery Corp",
+        "count" : "61"
+      }, {
+        "item" : "CLC XL Center",
+        "count" : "38"
+      } ],
+      "smallest" : "CLC XL Center",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461944,
+    "name" : "Fiscal Year",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fiscal_year",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140147432,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "2026/27",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024/25",
+        "count" : "24"
+      }, {
+        "item" : "2025/26",
+        "count" : "24"
+      }, {
+        "item" : "2023/24",
+        "count" : "22"
+      }, {
+        "item" : "2022/23",
+        "count" : "12"
+      }, {
+        "item" : "2021/22",
+        "count" : "9"
+      }, {
+        "item" : "2026/27",
+        "count" : "8"
+      } ],
+      "smallest" : "2021/22",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461945,
+    "name" : "Month Ending",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "month_ending",
+    "position" : 3,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 140147433,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "2026-10-31T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024-08-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-06-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-09-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-12-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-08-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-02-28T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-10-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-05-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-11-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-05-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-12-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-06-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-06-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-02-29T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-07-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-10-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-03-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-01-31T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-04-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-03-31T00:00:00.000",
+        "count" : "2"
+      } ],
+      "smallest" : "2021-10-31T00:00:00.000",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461946,
+    "name" : "Wagers",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "wagers",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147434,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "12851141",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8916591",
+        "count" : "1"
+      }, {
+        "item" : "308676",
+        "count" : "1"
+      }, {
+        "item" : "486015",
+        "count" : "1"
+      }, {
+        "item" : "7105213",
+        "count" : "1"
+      }, {
+        "item" : "8336983",
+        "count" : "1"
+      }, {
+        "item" : "7746588",
+        "count" : "1"
+      }, {
+        "item" : "299007",
+        "count" : "1"
+      }, {
+        "item" : "10539045",
+        "count" : "1"
+      }, {
+        "item" : "417356",
+        "count" : "1"
+      }, {
+        "item" : "10572386",
+        "count" : "1"
+      }, {
+        "item" : "5258797",
+        "count" : "1"
+      }, {
+        "item" : "6863340",
+        "count" : "1"
+      }, {
+        "item" : "6770763",
+        "count" : "1"
+      }, {
+        "item" : "8371466",
+        "count" : "1"
+      }, {
+        "item" : "7434090",
+        "count" : "1"
+      }, {
+        "item" : "5720351",
+        "count" : "1"
+      }, {
+        "item" : "226026",
+        "count" : "1"
+      }, {
+        "item" : "6849184",
+        "count" : "1"
+      }, {
+        "item" : "6560150",
+        "count" : "1"
+      }, {
+        "item" : "294527",
+        "count" : "1"
+      } ],
+      "smallest" : "85235",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461947,
+    "name" : "Patron Winnings",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "patron_winnings",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147435,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "12286846",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6516572",
+        "count" : "1"
+      }, {
+        "item" : "212460",
+        "count" : "1"
+      }, {
+        "item" : "5603287",
+        "count" : "1"
+      }, {
+        "item" : "5928299",
+        "count" : "1"
+      }, {
+        "item" : "4818220",
+        "count" : "1"
+      }, {
+        "item" : "326534",
+        "count" : "1"
+      }, {
+        "item" : "7883062",
+        "count" : "1"
+      }, {
+        "item" : "203517",
+        "count" : "1"
+      }, {
+        "item" : "255625",
+        "count" : "1"
+      }, {
+        "item" : "4732906",
+        "count" : "1"
+      }, {
+        "item" : "241017",
+        "count" : "1"
+      }, {
+        "item" : "4835451",
+        "count" : "1"
+      }, {
+        "item" : "10355387",
+        "count" : "1"
+      }, {
+        "item" : "262172",
+        "count" : "1"
+      }, {
+        "item" : "6913763",
+        "count" : "1"
+      }, {
+        "item" : "5972481",
+        "count" : "1"
+      }, {
+        "item" : "43604",
+        "count" : "1"
+      }, {
+        "item" : "260959",
+        "count" : "1"
+      }, {
+        "item" : "8250219",
+        "count" : "1"
+      }, {
+        "item" : "7624428",
+        "count" : "1"
+      } ],
+      "smallest" : "43604",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461948,
+    "name" : "Cancelled Wagers",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "cancelled_wagers",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147436,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "83643",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8961",
+        "count" : "1"
+      }, {
+        "item" : "10994",
+        "count" : "1"
+      }, {
+        "item" : "8423",
+        "count" : "1"
+      }, {
+        "item" : "20640",
+        "count" : "1"
+      }, {
+        "item" : "32891",
+        "count" : "1"
+      }, {
+        "item" : "355",
+        "count" : "1"
+      }, {
+        "item" : "5532",
+        "count" : "1"
+      }, {
+        "item" : "218",
+        "count" : "1"
+      }, {
+        "item" : "450",
+        "count" : "1"
+      }, {
+        "item" : "215",
+        "count" : "1"
+      }, {
+        "item" : "2155",
+        "count" : "1"
+      }, {
+        "item" : "20351",
+        "count" : "1"
+      }, {
+        "item" : "9766",
+        "count" : "1"
+      }, {
+        "item" : "30604",
+        "count" : "1"
+      }, {
+        "item" : "3681",
+        "count" : "1"
+      }, {
+        "item" : "748",
+        "count" : "1"
+      }, {
+        "item" : "17243",
+        "count" : "1"
+      }, {
+        "item" : "34395",
+        "count" : "1"
+      }, {
+        "item" : "24608",
+        "count" : "1"
+      }, {
+        "item" : "83643",
+        "count" : "1"
+      } ],
+      "smallest" : "20",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461949,
+    "name" : "Monthly Resettlements (3)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "monthly_resettlements_3",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147437,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "26321",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "70"
+      }, {
+        "item" : "8912",
+        "count" : "1"
+      }, {
+        "item" : "6328",
+        "count" : "1"
+      }, {
+        "item" : "24013",
+        "count" : "1"
+      }, {
+        "item" : "-275",
+        "count" : "1"
+      }, {
+        "item" : "3395",
+        "count" : "1"
+      }, {
+        "item" : "3487",
+        "count" : "1"
+      }, {
+        "item" : "9579",
+        "count" : "1"
+      }, {
+        "item" : "-4151",
+        "count" : "1"
+      }, {
+        "item" : "8565",
+        "count" : "1"
+      }, {
+        "item" : "26321",
+        "count" : "1"
+      }, {
+        "item" : "1182",
+        "count" : "1"
+      }, {
+        "item" : "9392",
+        "count" : "1"
+      }, {
+        "item" : "12169",
+        "count" : "1"
+      }, {
+        "item" : "-8894",
+        "count" : "1"
+      }, {
+        "item" : "-807",
+        "count" : "1"
+      }, {
+        "item" : "-1300",
+        "count" : "1"
+      }, {
+        "item" : "-2563",
+        "count" : "1"
+      }, {
+        "item" : "4863",
+        "count" : "1"
+      }, {
+        "item" : "1834",
+        "count" : "1"
+      } ],
+      "smallest" : "-8894",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461950,
+    "name" : "Online Sports Wagering Win/(Loss)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "online_sports_wagering_win",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147438,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "1485432",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1425375",
+        "count" : "1"
+      }, {
+        "item" : "875505",
+        "count" : "1"
+      }, {
+        "item" : "1028980",
+        "count" : "1"
+      }, {
+        "item" : "1159183",
+        "count" : "1"
+      }, {
+        "item" : "351569",
+        "count" : "1"
+      }, {
+        "item" : "631143",
+        "count" : "1"
+      }, {
+        "item" : "35749",
+        "count" : "1"
+      }, {
+        "item" : "35596",
+        "count" : "1"
+      }, {
+        "item" : "412261",
+        "count" : "1"
+      }, {
+        "item" : "17208",
+        "count" : "1"
+      }, {
+        "item" : "1268174",
+        "count" : "1"
+      }, {
+        "item" : "14145",
+        "count" : "1"
+      }, {
+        "item" : "888740",
+        "count" : "1"
+      }, {
+        "item" : "47644",
+        "count" : "1"
+      }, {
+        "item" : "6055",
+        "count" : "1"
+      }, {
+        "item" : "450470",
+        "count" : "1"
+      }, {
+        "item" : "886744",
+        "count" : "1"
+      }, {
+        "item" : "72139",
+        "count" : "1"
+      }, {
+        "item" : "1021227",
+        "count" : "1"
+      }, {
+        "item" : "593521",
+        "count" : "1"
+      } ],
+      "smallest" : "-31055",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461951,
+    "name" : "Federal Excise Tax (4)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "federal_excise_tax_4",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147439,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "32079",
+      "null" : "0",
+      "top" : [ {
+        "item" : "819",
+        "count" : "2"
+      }, {
+        "item" : "984",
+        "count" : "2"
+      }, {
+        "item" : "24412",
+        "count" : "1"
+      }, {
+        "item" : "17130",
+        "count" : "1"
+      }, {
+        "item" : "16422",
+        "count" : "1"
+      }, {
+        "item" : "20766",
+        "count" : "1"
+      }, {
+        "item" : "534",
+        "count" : "1"
+      }, {
+        "item" : "882",
+        "count" : "1"
+      }, {
+        "item" : "19316",
+        "count" : "1"
+      }, {
+        "item" : "15889",
+        "count" : "1"
+      }, {
+        "item" : "13769",
+        "count" : "1"
+      }, {
+        "item" : "17832",
+        "count" : "1"
+      }, {
+        "item" : "15793",
+        "count" : "1"
+      }, {
+        "item" : "17858",
+        "count" : "1"
+      }, {
+        "item" : "801",
+        "count" : "1"
+      }, {
+        "item" : "26338",
+        "count" : "1"
+      }, {
+        "item" : "26473",
+        "count" : "1"
+      }, {
+        "item" : "25248",
+        "count" : "1"
+      }, {
+        "item" : "13532",
+        "count" : "1"
+      }, {
+        "item" : "25824",
+        "count" : "1"
+      } ],
+      "smallest" : "213",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461952,
+    "name" : "Unadjusted Monthly Gaming Revenue",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "unadjusted_monthly_gaming",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147440,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "1461010",
+      "null" : "0",
+      "top" : [ {
+        "item" : "439253",
+        "count" : "1"
+      }, {
+        "item" : "852691",
+        "count" : "1"
+      }, {
+        "item" : "72294",
+        "count" : "1"
+      }, {
+        "item" : "37953",
+        "count" : "1"
+      }, {
+        "item" : "504281",
+        "count" : "1"
+      }, {
+        "item" : "1461010",
+        "count" : "1"
+      }, {
+        "item" : "27537",
+        "count" : "1"
+      }, {
+        "item" : "47133",
+        "count" : "1"
+      }, {
+        "item" : "917805",
+        "count" : "1"
+      }, {
+        "item" : "683877",
+        "count" : "1"
+      }, {
+        "item" : "1071851",
+        "count" : "1"
+      }, {
+        "item" : "341076",
+        "count" : "1"
+      }, {
+        "item" : "870322",
+        "count" : "1"
+      }, {
+        "item" : "1011407",
+        "count" : "1"
+      }, {
+        "item" : "40622",
+        "count" : "1"
+      }, {
+        "item" : "653656",
+        "count" : "1"
+      }, {
+        "item" : "651376",
+        "count" : "1"
+      }, {
+        "item" : "979159",
+        "count" : "1"
+      }, {
+        "item" : "396051",
+        "count" : "1"
+      }, {
+        "item" : "610414",
+        "count" : "1"
+      } ],
+      "smallest" : "-32173",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461953,
+    "name" : "Promotional Coupons or Credits Wagered (5)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "promotional_coupons_or_credits",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147441,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "99"
+      } ],
+      "smallest" : "0",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461954,
+    "name" : "Promotional Deduction (6)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "promotional_deduction_6",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147442,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "99"
+      } ],
+      "smallest" : "0",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461955,
+    "name" : "Total Gross Gaming Revenue",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "total_gross_gaming",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147443,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "1461010",
+      "null" : "0",
+      "top" : [ {
+        "item" : "439253",
+        "count" : "1"
+      }, {
+        "item" : "852691",
+        "count" : "1"
+      }, {
+        "item" : "72294",
+        "count" : "1"
+      }, {
+        "item" : "37953",
+        "count" : "1"
+      }, {
+        "item" : "504281",
+        "count" : "1"
+      }, {
+        "item" : "1461010",
+        "count" : "1"
+      }, {
+        "item" : "27537",
+        "count" : "1"
+      }, {
+        "item" : "47133",
+        "count" : "1"
+      }, {
+        "item" : "917805",
+        "count" : "1"
+      }, {
+        "item" : "683877",
+        "count" : "1"
+      }, {
+        "item" : "1071851",
+        "count" : "1"
+      }, {
+        "item" : "341076",
+        "count" : "1"
+      }, {
+        "item" : "870322",
+        "count" : "1"
+      }, {
+        "item" : "1011407",
+        "count" : "1"
+      }, {
+        "item" : "40622",
+        "count" : "1"
+      }, {
+        "item" : "653656",
+        "count" : "1"
+      }, {
+        "item" : "651376",
+        "count" : "1"
+      }, {
+        "item" : "979159",
+        "count" : "1"
+      }, {
+        "item" : "396051",
+        "count" : "1"
+      }, {
+        "item" : "610414",
+        "count" : "1"
+      } ],
+      "smallest" : "-32173",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 552461956,
+    "name" : "Payment (7)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "payment_7",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140147444,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "200889",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4793",
+        "count" : "2"
+      }, {
+        "item" : "0",
+        "count" : "2"
+      }, {
+        "item" : "5941",
+        "count" : "1"
+      }, {
+        "item" : "147379",
+        "count" : "1"
+      }, {
+        "item" : "126198",
+        "count" : "1"
+      }, {
+        "item" : "132196",
+        "count" : "1"
+      }, {
+        "item" : "1872",
+        "count" : "1"
+      }, {
+        "item" : "9712",
+        "count" : "1"
+      }, {
+        "item" : "4232",
+        "count" : "1"
+      }, {
+        "item" : "88025",
+        "count" : "1"
+      }, {
+        "item" : "120241",
+        "count" : "1"
+      }, {
+        "item" : "71762",
+        "count" : "1"
+      }, {
+        "item" : "2701",
+        "count" : "1"
+      }, {
+        "item" : "130684",
+        "count" : "1"
+      }, {
+        "item" : "117245",
+        "count" : "1"
+      }, {
+        "item" : "71672",
+        "count" : "1"
+      }, {
+        "item" : "730",
+        "count" : "1"
+      }, {
+        "item" : "138128",
+        "count" : "1"
+      }, {
+        "item" : "157547",
+        "count" : "1"
+      }, {
+        "item" : "171465",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "99",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Agency" : {
+        "Agency" : "Department of Consumer Protection"
+      },
+      "Details" : {
+        "Update Frequency" : "Monthly",
+        "Geographic Unit" : "Not applicable"
+      }
+    },
+    "rowLabel" : "monthly total",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "v5fn-ud69",
+    "displayName" : "jasoncohen",
+    "screenName" : "jasoncohen",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "v5fn-ud69",
+    "displayName" : "jasoncohen",
+    "screenName" : "jasoncohen",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "wagering", "gaming" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

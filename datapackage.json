@@ -1,0 +1,690 @@
+{
+  "name": "us-gambling-revenue",
+  "title": "US Gambling Revenue by State",
+  "description": "Monthly revenue from casinos, sports betting and online casinos in 19 US states, from each state's regulator. Together they reported about $64 billion in 2025, almost a third of it from sports betting and online casinos.",
+  "status": "monitored",
+  "keywords": [
+    "gambling revenue by state",
+    "casino revenue",
+    "sports betting revenue",
+    "online casino revenue",
+    "iGaming",
+    "gross gaming revenue",
+    "US gambling statistics",
+    "sports betting handle"
+  ],
+  "licenses": [
+    {
+      "name": "PDDL-1.0",
+      "title": "Open Data Commons Public Domain Dedication and License 1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Connecticut Department of Consumer Protection, Selected Online Casino Gaming Data (data.ct.gov)",
+      "path": "https://data.ct.gov/d/imqd-at3c"
+    },
+    {
+      "title": "Connecticut Department of Consumer Protection, Selected Online Sport Wagering Data (data.ct.gov)",
+      "path": "https://data.ct.gov/d/xf6g-659c"
+    },
+    {
+      "title": "Connecticut Department of Consumer Protection, Schedule of Selected Retail Sports Wagering Data (data.ct.gov)",
+      "path": "https://data.ct.gov/d/yb54-t38r"
+    },
+    {
+      "title": "Delaware Lottery, Video Lottery Monthly Net Proceeds",
+      "path": "https://www.delottery.com/More/Video-Lottery/Monthly-Net-Proceeds"
+    },
+    {
+      "title": "Delaware Lottery, Table Games Monthly Proceeds and Distribution",
+      "path": "https://www.delottery.com/More/Table-Games/Revenue-Distribution"
+    },
+    {
+      "title": "Delaware Lottery, Sports Lottery Monthly Net Proceeds",
+      "path": "https://www.delottery.com/Sports-Lottery/Monthly-Net-Proceeds"
+    },
+    {
+      "title": "Delaware Lottery, iGaming Monthly Net Proceeds",
+      "path": "https://www.delottery.com/More/iGaming/Monthly-Net-Proceeds"
+    },
+    {
+      "title": "Iowa Racing and Gaming Commission, Gaming Revenue",
+      "path": "https://irgc.iowa.gov/publications-reports/gaming-revenue"
+    },
+    {
+      "title": "Iowa Racing and Gaming Commission, Sports Wagering Revenue",
+      "path": "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue"
+    },
+    {
+      "title": "Illinois Gaming Board, Casino Reports (online report form)",
+      "path": "https://igbapps.illinois.gov/CasinoReports_AEM.aspx"
+    },
+    {
+      "title": "Illinois Gaming Board, Sports Wagering Reports (online report form)",
+      "path": "https://igbapps.illinois.gov/SportsReports_AEM.aspx"
+    },
+    {
+      "title": "Illinois Gaming Board, Casino Reports and archived monthly PDFs",
+      "path": "https://igb.illinois.gov/casino-gambling/casino-reports.html"
+    },
+    {
+      "title": "Indiana Gaming Commission, Monthly Revenue Reports",
+      "path": "https://www.in.gov/igc/publications/monthly-revenue"
+    },
+    {
+      "title": "Indiana Gaming Commission, Archived Monthly Revenue Reports",
+      "path": "https://www.in.gov/igc/publications/archived-monthly-revenue-reports/"
+    },
+    {
+      "title": "Louisiana State Police, Gaming Enforcement Division: Gaming Revenue Reports",
+      "path": "https://lsp.org/about/leadershipsections/bureau-of-investigation/gaming-enforcement-division/gaming-revenue-reports/"
+    },
+    {
+      "title": "Louisiana State Police, Gaming Revenue Reports archive",
+      "path": "https://lsp.org/about/leadershipsections/bureau-of-investigation/gaming-enforcement-division/gaming-revenue-reports/gaming-revenue-reports-archive/"
+    },
+    {
+      "title": "Massachusetts Gaming Commission, Revenue Reports",
+      "path": "https://massgaming.com/regulations/revenue/"
+    },
+    {
+      "title": "Massachusetts Gaming Commission, Revenue Report Archives",
+      "path": "https://massgaming.com/regulations/revenue/revenue-report-archives/"
+    },
+    {
+      "title": "Maryland Lottery and Gaming, Casino Revenue Reports",
+      "path": "https://www.mdgaming.com/marylands-casinos/revenue-reports/"
+    },
+    {
+      "title": "Maryland Lottery and Gaming, Sports Wagering Revenue Reports",
+      "path": "https://www.mdgaming.com/maryland-sports-wagering/revenue-reports/"
+    },
+    {
+      "title": "Missouri Gaming Commission, Riverboat Casino Financial Reports",
+      "path": "https://www.mgc.dps.mo.gov/Casino_Gaming/rb_financials/rb_Fin_main.html"
+    },
+    {
+      "title": "Missouri Gaming Commission, Sports Wagering Financial Reports",
+      "path": "https://www.mgc.dps.mo.gov/SportsWagering/sw_financials/rb_SWFin_main.html"
+    },
+    {
+      "title": "Mississippi Gaming Commission, Monthly Reports (casino adjusted gross gaming revenue, sports wagering)",
+      "path": "https://www.msgamingcommission.com/reports/monthly_reports"
+    },
+    {
+      "title": "North Carolina State Lottery Commission, Sports Betting Revenue Reports",
+      "path": "https://ncgaming.gov/reports/"
+    },
+    {
+      "title": "Nebraska Racing and Gaming Commission, Gaming Reports",
+      "path": "https://nrgc.nebraska.gov/gaming/reports"
+    },
+    {
+      "title": "New Jersey Division of Gaming Enforcement, monthly gaming revenue press releases and statistics (nj.gov)",
+      "path": "https://www.nj.gov/oag/ge/docs/Financials/"
+    },
+    {
+      "title": "Nevada Gaming Control Board, Gaming Revenue Information (monthly revenue reports)",
+      "path": "https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/"
+    },
+    {
+      "title": "NY State Gaming Commission, Revenue Reports",
+      "path": "https://gaming.ny.gov/revenue-reports"
+    },
+    {
+      "title": "NY State Gaming Commission, Statewide Commercial Gaming Results (monthly)",
+      "path": "https://gaming.ny.gov/statewide-commercial-casino-monthly-report-excel"
+    },
+    {
+      "title": "NY State Gaming Commission, Total Mobile Sports Wagering GGR (monthly)",
+      "path": "https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel"
+    },
+    {
+      "title": "NY State Gaming Commission, Statewide Video Gaming Totals (monthly)",
+      "path": "https://gaming.ny.gov/statewide-video-gaming-monthly-report-excel"
+    },
+    {
+      "title": "Ohio Casino Control Commission, Revenue Reports (casino and sports gaming)",
+      "path": "https://casinocontrol.ohio.gov/about/revenue-reports/04-revenue-reports"
+    },
+    {
+      "title": "Pennsylvania Gaming Control Board, Revenue (monthly reports by game type and fiscal year)",
+      "path": "https://gamingcontrolboard.pa.gov/news-and-transparency/revenue"
+    },
+    {
+      "title": "Rhode Island Lottery, Financials (monthly VLT, table games, sportsbook and iGaming revenue)",
+      "path": "https://www.rilot.com/en-us/about-us/financials.html"
+    },
+    {
+      "title": "Virginia Lottery, Sports Betting Reports (Reports to the General Assembly)",
+      "path": "https://rga.lis.virginia.gov/Published/2026/RD532"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/revenue-by-state.csv",
+      "name": "revenue-by-state",
+      "title": "Gambling revenue by state, month and type",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "CT",
+                "DE",
+                "IA",
+                "IL",
+                "IN",
+                "LA",
+                "MA",
+                "MD",
+                "MO",
+                "MS",
+                "NC",
+                "NE",
+                "NJ",
+                "NV",
+                "NY",
+                "OH",
+                "PA",
+                "RI",
+                "VA"
+              ]
+            },
+            "description": "Two-letter US state code."
+          },
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Calendar month the revenue was earned (Delaware: the month its accounting period ends)."
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "casino",
+                "sports",
+                "igaming"
+              ]
+            },
+            "description": "casino: land-based casinos and racinos (slots, table games, poker); excludes route gaming such as truck-stop video poker, sports betting, horse racing and lottery. sports: sports betting, retail and online. igaming: online casino games (slots, table games, poker)."
+          },
+          {
+            "name": "revenue",
+            "type": "integer",
+            "description": "Gaming revenue in US dollars as reported by the state regulator: roughly, amounts wagered minus winnings paid. Taken before promotional credits are deducted where the regulator reports that figure (see promos_deducted); a few regulators also deduct federal excise tax or other adjustments (see source_measure). Not adjusted for inflation. Sports revenue can be negative in a month when bettors win."
+          },
+          {
+            "name": "handle",
+            "type": "integer",
+            "description": "Sports only: total amount wagered in US dollars, where the regulator reports it. Blank otherwise."
+          },
+          {
+            "name": "promos_deducted",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            },
+            "description": "Whether promotional credits or free play have been subtracted from revenue: no (revenue is before promotions), yes (after), unknown (the regulator does not say)."
+          },
+          {
+            "name": "source_measure",
+            "type": "string",
+            "description": "The regulator's own name for the figure and any adjustment made here."
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "description": "The archived regulator file(s) the figure was read from, relative to archive/ in the GitHub repository."
+          }
+        ],
+        "primaryKey": [
+          "state",
+          "month",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "path": "data/annual-totals.csv",
+      "name": "annual-totals",
+      "title": "Gambling revenue by year and type, all states in the dataset",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year (complete years only)."
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "casino",
+                "sports",
+                "igaming"
+              ]
+            },
+            "description": "casino: land-based casinos and racinos (slots, table games, poker); excludes route gaming such as truck-stop video poker, sports betting, horse racing and lottery. sports: sports betting, retail and online. igaming: online casino games (slots, table games, poker)."
+          },
+          {
+            "name": "revenue",
+            "type": "integer",
+            "description": "Sum of revenue over the states in this dataset that reported this type in the year, US dollars."
+          },
+          {
+            "name": "revenue_billions",
+            "type": "number",
+            "description": "revenue in billions of US dollars, rounded."
+          },
+          {
+            "name": "states_reporting",
+            "type": "integer",
+            "description": "Number of states in the sum. It grows as states legalise sports betting and online casinos."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "path": "data/annual-by-state.csv",
+      "name": "annual-by-state",
+      "title": "Gambling revenue by year, state and type",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year (complete years only)."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "CT",
+                "DE",
+                "IA",
+                "IL",
+                "IN",
+                "LA",
+                "MA",
+                "MD",
+                "MO",
+                "MS",
+                "NC",
+                "NE",
+                "NJ",
+                "NV",
+                "NY",
+                "OH",
+                "PA",
+                "RI",
+                "VA"
+              ]
+            },
+            "description": "Two-letter US state code."
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "casino",
+                "sports",
+                "igaming"
+              ]
+            },
+            "description": "casino: land-based casinos and racinos (slots, table games, poker); excludes route gaming such as truck-stop video poker, sports betting, horse racing and lottery. sports: sports betting, retail and online. igaming: online casino games (slots, table games, poker)."
+          },
+          {
+            "name": "revenue",
+            "type": "integer",
+            "description": "Sum of the monthly revenue in the year, US dollars."
+          },
+          {
+            "name": "revenue_billions",
+            "type": "number",
+            "description": "revenue in billions of US dollars, rounded."
+          },
+          {
+            "name": "months",
+            "type": "integer",
+            "description": "Months with data in the year (under 12 in a launch year or where a report is missing)."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "state",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "path": "data/monthly-totals.csv",
+      "name": "monthly-totals",
+      "title": "Gambling revenue by month and type, all states in the dataset",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Calendar month."
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "casino",
+                "sports",
+                "igaming"
+              ]
+            },
+            "description": "casino: land-based casinos and racinos (slots, table games, poker); excludes route gaming such as truck-stop video poker, sports betting, horse racing and lottery. sports: sports betting, retail and online. igaming: online casino games (slots, table games, poker)."
+          },
+          {
+            "name": "revenue",
+            "type": "integer",
+            "description": "Sum of revenue over the states reporting this type in the month, US dollars."
+          },
+          {
+            "name": "states_reporting",
+            "type": "integer",
+            "description": "Number of states in the sum."
+          }
+        ],
+        "primaryKey": [
+          "month",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "path": "data/coverage.csv",
+      "name": "coverage",
+      "title": "Which states and months are covered, and what each regulator measures",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "CT",
+                "DE",
+                "IA",
+                "IL",
+                "IN",
+                "LA",
+                "MA",
+                "MD",
+                "MO",
+                "MS",
+                "NC",
+                "NE",
+                "NJ",
+                "NV",
+                "NY",
+                "OH",
+                "PA",
+                "RI",
+                "VA"
+              ]
+            },
+            "description": "Two-letter US state code."
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "casino",
+                "sports",
+                "igaming"
+              ]
+            },
+            "description": "casino: land-based casinos and racinos (slots, table games, poker); excludes route gaming such as truck-stop video poker, sports betting, horse racing and lottery. sports: sports betting, retail and online. igaming: online casino games (slots, table games, poker)."
+          },
+          {
+            "name": "first_month",
+            "type": "yearmonth",
+            "description": "First month with data (from January 2018)."
+          },
+          {
+            "name": "last_month",
+            "type": "yearmonth",
+            "description": "Latest month with data."
+          },
+          {
+            "name": "months",
+            "type": "integer",
+            "description": "Months with data."
+          },
+          {
+            "name": "source_measure",
+            "type": "string",
+            "description": "The regulator's name for the figure, latest month."
+          },
+          {
+            "name": "promos_deducted",
+            "type": "string",
+            "description": "As in revenue-by-state, latest month."
+          }
+        ],
+        "primaryKey": [
+          "state",
+          "vertical"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "annual-totals",
+      "title": "Gambling revenue in 19 states, by type",
+      "description": "Yearly revenue from casinos, sports betting and online casinos in the 19 states in this dataset. Sports betting and online casinos grew from under $1 billion in 2018 to about $20 billion in 2025, almost a third of the total. Casino revenue rose by about a fifth, to $44 billion. The 2020 dip is the pandemic closures.",
+      "resourceName": "annual-totals",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d",
+          "type": "band"
+        },
+        "y": {
+          "grid": true,
+          "label": "Revenue, $ billion"
+        },
+        "color": {
+          "legend": true,
+          "range": [
+            "#111827",
+            "#c4c8ce",
+            "#8b929d"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barY",
+            "x": "year",
+            "y": "revenue_billions",
+            "fill": "vertical"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2018,
+                "revenue_billions": 40.5,
+                "label": "$37bn"
+              },
+              {
+                "year": 2025,
+                "revenue_billions": 67,
+                "label": "$64bn"
+              }
+            ],
+            "x": "year",
+            "y": "revenue_billions",
+            "tip": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-jersey",
+      "title": "New Jersey: online casinos overtake Atlantic City",
+      "description": "Monthly revenue from New Jersey's online casinos and its Atlantic City casinos. In 2025 online casinos took in $2.91 billion, just ahead of the casinos' $2.89 billion, and almost ten times what they made in 2018. The casinos' own revenue has grown by under a tenth since 2019.",
+      "resourceName": "revenue-by-state",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 56,
+        "dateFields": [
+          "month"
+        ],
+        "filter": {
+          "field": "state",
+          "eq": "NJ"
+        },
+        "y": {
+          "grid": true,
+          "tickFormat": "~s",
+          "label": "Revenue per month, $"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "month",
+            "y": "revenue",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "vertical",
+              "eq": "casino"
+            },
+            "sort": "month"
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "revenue",
+            "stroke": "#111827",
+            "filter": {
+              "field": "vertical",
+              "eq": "igaming"
+            },
+            "sort": "month"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2018-09-01",
+                "revenue": 300000000,
+                "label": "Atlantic City casinos"
+              }
+            ],
+            "x": "month",
+            "y": "revenue",
+            "stroke": "#8b929d",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2018-09-01",
+                "revenue": 75000000,
+                "label": "Online casinos"
+              }
+            ],
+            "x": "month",
+            "y": "revenue",
+            "stroke": "#111827",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2024-07-01",
+                "revenue": 345000000,
+                "label": "2025: online $2.91bn, casinos $2.89bn"
+              }
+            ],
+            "x": "month",
+            "y": "revenue",
+            "stroke": "#111827",
+            "tip": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-state",
+      "title": "Gambling revenue by state in 2025",
+      "description": "Revenue from casinos, sports betting and online casinos in 2025, for the 19 states in this dataset. Nevada took in $15.8 billion, a quarter of the $64 billion total, almost all of it from casinos. Pennsylvania and New Jersey, with big online casino markets, come next at $7.6 billion and $7 billion.",
+      "resourceName": "annual-by-state",
+      "specType": "plot",
+      "spec": {
+        "height": 520,
+        "marginLeft": 40,
+        "filter": {
+          "field": "year",
+          "eq": 2025
+        },
+        "x": {
+          "grid": true,
+          "label": "Revenue in 2025, $ billion"
+        },
+        "color": {
+          "legend": true,
+          "range": [
+            "#111827",
+            "#c4c8ce",
+            "#8b929d"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "y": "state",
+            "x": "revenue_billions",
+            "fill": "vertical",
+            "sort": "revenue_billions"
+          }
+        ]
+      }
+    }
+  ]
+}
