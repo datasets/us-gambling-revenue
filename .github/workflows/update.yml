@@ -44,6 +44,8 @@ jobs:
             m="${f%.py}"
             PYTHONPATH=..:. python3 -c "import $m; getattr($m, 'selfcheck', lambda: None)()" || exit 1
           done
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit if the data changed
         run: |
           if git diff --quiet -- data/; then
