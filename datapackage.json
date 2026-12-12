@@ -510,57 +510,96 @@
   "views": [
     {
       "name": "annual-totals",
-      "title": "Gambling revenue in 19 states, by type",
+      "title": "Sports betting and online casinos now bring in almost a third of gambling revenue",
       "description": "Yearly revenue from casinos, sports betting and online casinos in the 19 states in this dataset. Sports betting and online casinos grew from under $1 billion in 2018 to about $20 billion in 2025, almost a third of the total. Casino revenue rose by about a fifth, to $44 billion. The 2020 dip is the pandemic closures.",
-      "resourceName": "annual-totals",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
-        "height": 380,
-        "marginLeft": 48,
-        "x": {
-          "tickFormat": "d",
-          "type": "band"
-        },
-        "y": {
-          "grid": true,
-          "label": "Revenue, $ billion"
-        },
-        "color": {
-          "legend": true,
-          "range": [
-            "#111827",
-            "#c4c8ce",
-            "#8b929d"
-          ]
-        },
-        "marks": [
+        "width": "container",
+        "height": 360,
+        "transform": [
           {
-            "type": "barY",
-            "x": "year",
-            "y": "revenue_billions",
-            "fill": "vertical"
+            "calculate": "datum.vertical == 'casino' ? 'Casinos' : datum.vertical == 'sports' ? 'Sports betting' : 'Online casinos'",
+            "as": "type"
           },
           {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 2018,
-                "revenue_billions": 40.5,
-                "label": "$37bn"
-              },
-              {
-                "year": 2025,
-                "revenue_billions": 67,
-                "label": "$64bn"
-              }
-            ],
-            "x": "year",
-            "y": "revenue_billions",
-            "tip": false,
-            "text": "label"
+            "calculate": "datum.vertical == 'casino' ? 0 : datum.vertical == 'sports' ? 1 : 2",
+            "as": "order"
           }
-        ]
-      }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "ordinal",
+            "axis": {
+              "title": null,
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "revenue_billions",
+            "type": "quantitative",
+            "stack": "zero",
+            "axis": {
+              "title": "Revenue (billions of US dollars)"
+            }
+          },
+          "color": {
+            "field": "type",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Casinos",
+              "Sports betting",
+              "Online casinos"
+            ],
+            "scale": {
+              "domain": [
+                "Casinos",
+                "Sports betting",
+                "Online casinos"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d",
+                "#c4c8ce"
+              ]
+            }
+          },
+          "order": {
+            "field": "order",
+            "type": "quantitative"
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "ordinal",
+              "title": "Year"
+            },
+            {
+              "field": "type",
+              "type": "nominal",
+              "title": "Type"
+            },
+            {
+              "field": "revenue_billions",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Revenue ($ billion)"
+            },
+            {
+              "field": "states_reporting",
+              "type": "quantitative",
+              "title": "States reporting"
+            }
+          ]
+        }
+      },
+      "resources": [
+        "annual-totals"
+      ]
     },
     {
       "name": "new-jersey",
