@@ -29,7 +29,7 @@
 	<!--<link href="../../SpryAssets/SpryTabbedPanels.css" rel="stylesheet" type="text/css">-->
 	<script src="../../js/modernizr.custom.js"></script>
     <script src="../../js/modernizr-2.5.3.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     
     <script src="../../js/jquery.flexslider.js"></script> 
     <script src="../../SpryAssets/SpryAccordion.js" ></script>
@@ -38,6 +38,7 @@
  
 <!-- Place in the <head>, after the three links -->
 
+<!-- UPDATING 12/17/2026 ELZIE
 <script>
 		$(window).load(function() {
 		$('.flexslider').flexslider();
@@ -47,7 +48,7 @@
 		if (field.defaultValue == field.value) field.value = '';
 		else if (field.value == '') field.value = field.defaultValue;
 		}
-    </script>
+    </script> --!>
         <!-- 
         To learn more about the conditional comments around the html tags at the top of the file:
         paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/
@@ -96,14 +97,27 @@
 <!-- Place in the <head>, after the three links -->
 
 	<script>
-		$(window).load(function() {
+		//MORE UPDATES 12/17/2026 ELZIE
+		/*$(window).load(function() {
 		$('.flexslider').flexslider();
 		});
 		/* clear text fields in search box*/
-		function clearText(field){
+		/*function clearText(field){
 		if (field.defaultValue == field.value) field.value = '';
 		else if (field.value == '') field.value = field.defaultValue;
-		}
+		}*/
+		
+		 $(window).on('load', function() {
+        	$('.flexslider').flexslider();
+			});
+
+    	/* clear text fields in search box */
+    	function clearText(field) {
+        if (field.defaultValue == field.value)
+            field.value = '';
+        else if (field.value == '')
+            field.value = field.defaultValue;
+    }
     </script>
         <!-- 
         To learn more about the conditional comments around the html tags at the top of the file:
@@ -424,9 +438,19 @@
 </thead>
 <tbody>
  <tr>
+			          <td>November</td>
+			          <td><a href="FY27_FinReport/12_Dec/WEB1126.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/12_Dec/WEB1126.xlsx" title="This link will open an Excel document">Excel</a></td>
+                        <td>Not Available</td>
+			         
+			          <td><a href="FY27_FinReport/12_Dec/MktAnal112026.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/12_Dec/MktAnal112026.xlsx" title="This link will open an Excel document">Excel</a></td>
+			          <td><a href="FY27_FinReport/12_Dec/Summary1126.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/12_Dec/Summary1126.xlsx" title="This link will open an Excel document">Excel</a></td>
+			          <td><a href="FY27_FinReport/12_Dec/Rpt21126.pdf" title="This link will open a PDF">PDF</a></td>
+	              </tr>
+ <tr>
 			          <td>October</td>
 			          <td><a href="FY27_FinReport/11_Nov/WEB1026.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/11_Nov/WEB1026.xlsx" title="This link will open an Excel document">Excel</a></td>
-                        <td>Not Available</td>
+                      <td><a href="FY27_FinReport/12_Dec/detail1026.pdf" title="This link will open a PDF">PDF</a>&#32;
+            <a href="FY27_FinReport/12_Dec/detail1026.xlsx" title="This link will open an Excel document">Excel</a></td>
 			         
 			          <td><a href="FY27_FinReport/11_Nov/MktAnal102026.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/11_Nov/MktAnal102026.xlsx" title="This link will open an Excel document">Excel</a></td>
 			          <td><a href="FY27_FinReport/11_Nov/Summary1026.pdf" title="This link will open a PDF">PDF</a>&#32; <a href="FY27_FinReport/11_Nov/Summary1026.xlsx" title="This link will open an Excel document">Excel</a></td>

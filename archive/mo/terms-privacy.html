@@ -29,7 +29,7 @@
 	<!--<link href="../../SpryAssets/SpryTabbedPanels.css" rel="stylesheet" type="text/css">-->
 	<script src="../js/modernizr.custom.js"></script>
     <script src="../js/modernizr-2.5.3.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     
     <script src="../js/jquery.flexslider.js"></script> 
     <script src="../SpryAssets/SpryAccordion.js" ></script>
@@ -38,6 +38,7 @@
  
 <!-- Place in the <head>, after the three links -->
 
+<!-- UPDATING 12/17/2026 ELZIE
 <script>
 		$(window).load(function() {
 		$('.flexslider').flexslider();
@@ -47,7 +48,7 @@
 		if (field.defaultValue == field.value) field.value = '';
 		else if (field.value == '') field.value = field.defaultValue;
 		}
-    </script>
+    </script> --!>
         <!-- 
         To learn more about the conditional comments around the html tags at the top of the file:
         paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/
@@ -96,14 +97,27 @@
 <!-- Place in the <head>, after the three links -->
 
 	<script>
-		$(window).load(function() {
+		//MORE UPDATES 12/17/2026 ELZIE
+		/*$(window).load(function() {
 		$('.flexslider').flexslider();
 		});
 		/* clear text fields in search box*/
-		function clearText(field){
+		/*function clearText(field){
 		if (field.defaultValue == field.value) field.value = '';
 		else if (field.value == '') field.value = field.defaultValue;
-		}
+		}*/
+		
+		 $(window).on('load', function() {
+        	$('.flexslider').flexslider();
+			});
+
+    	/* clear text fields in search box */
+    	function clearText(field) {
+        if (field.defaultValue == field.value)
+            field.value = '';
+        else if (field.value == '')
+            field.value = field.defaultValue;
+    }
     </script>
         <!-- 
         To learn more about the conditional comments around the html tags at the top of the file:

@@ -9,7 +9,7 @@
   "description" : "Notes:\n(1) Monthly payments are due to the State by the 15th of the following month.\n(2) The operation of the online sports wagering began on October 12, 2021.\n(3) Monthly resettlements are wagers where the original settled wager result is modified due to an error or change in result of the underlying event.\n(4) Federal Excise Tax is 0.25% of Net Wagers.\n(5) This amount shall only include coupons and credits issued for use for gaming in the state and redeemed in the State of Connecticut.\n(6) Per Public Act 21-23, from October 2021 – September 2022 the promotional deduction is limited to the lesser of 25% of sports wagering Win/Loss, or actual promotional coupons or credits wagered.  From October 2022 – September 2023 this limit drops to 20%, and to 15% thereafter..\n(7) Payment rate is 13.75% of Gross Gaming Revenue.  Monthly payment is the greater of the calculated payment or $0 (if calculated payment is negative).\n(8) In May 2022, MPI Master Wagering License CT, LLC reclassified $2.6M of certain bets from October 2021 - March 2022 originally reported as resettlements, as winnings.\nThis had no impact on Gross Gaming Revenue or payments to the state because winnings and resettlements are treated the same in the GGR calculation.  Corrected amounts are reported above.\n(9) In May 2022, MPI Master Wagering License CT, LLC revised its October 2021 filing to reflect patron winnings that were cashed after the close of operations during the limited\nhours of Soft Launch.  This adjustment reduced the payment due to the State of Connecticut by $31,669; taken as a credit against the May 2022 payment due.\n(10) In July 2024, Mohegan Digital, LLC's online gaming operator identified and reported data latency issues that caused errors in the May 2024 payment calculations submitted to the State of Connecticut.  Mohegan Digital, LLC  amended their May 2024 return, which resulted in an increase of $15,952 in both Wagers and Cancelled Wagers, an Increase of $5,375 in Patron Winnings, and a decrease of $5,375 in Monthly Resettlements.  Amended figures are shown above.\n(11) In December 2025, DraftKings revised its October 2025 filing to correct for an over reporting of $12,897 in patron winnings.  This resulted in an additional payment of $1,773.  Corrected amounts are reported above.",
   "diciBackend" : false,
   "displayType" : "table",
-  "downloadCount" : 84876,
+  "downloadCount" : 85228,
   "hideFromCatalog" : false,
   "hideFromDataJson" : false,
   "licenseId" : "PUBLIC_DOMAIN",
@@ -22,12 +22,12 @@
   "publicationDate" : 1655321525,
   "publicationGroup" : 18517358,
   "publicationStage" : "published",
-  "rowsUpdatedAt" : 1794601728,
-  "rowsUpdatedBy" : "cbjj-a2af",
+  "rowsUpdatedAt" : 1797368179,
+  "rowsUpdatedBy" : "v5fn-ud69",
   "tableId" : 18744712,
   "totalTimesRated" : 0,
-  "viewCount" : 15945,
-  "viewLastModified" : 1794601728,
+  "viewCount" : 16499,
+  "viewLastModified" : 1797368179,
   "viewType" : "tabular",
   "approvals" : [ {
     "reviewedAt" : 1638393879,
@@ -67,22 +67,22 @@
     "renderTypeName" : "text",
     "tableColumnId" : 140120769,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "MPI Master Wagering License CT, LLC",
       "null" : "0",
       "top" : [ {
         "item" : "Mohegan Digital, LLC",
-        "count" : "61"
+        "count" : "62"
       }, {
         "item" : "MPI Master Wagering License CT, LLC",
-        "count" : "61"
+        "count" : "62"
       }, {
         "item" : "CT Lottery Corp",
-        "count" : "61"
+        "count" : "62"
       } ],
       "smallest" : "CT Lottery Corp",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -95,7 +95,7 @@
     "renderTypeName" : "text",
     "tableColumnId" : 140120770,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "2026/27",
       "null" : "0",
       "top" : [ {
@@ -115,11 +115,11 @@
         "count" : "27"
       }, {
         "item" : "2026/27",
-        "count" : "12"
+        "count" : "15"
       } ],
       "smallest" : "2021/22",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -132,8 +132,8 @@
     "renderTypeName" : "calendar_date",
     "tableColumnId" : 140120771,
     "cachedContents" : {
-      "non_null" : "183",
-      "largest" : "2026-10-31T00:00:00.000",
+      "non_null" : "186",
+      "largest" : "2026-11-30T00:00:00.000",
       "null" : "0",
       "top" : [ {
         "item" : "2022-07-31T00:00:00.000",
@@ -197,8 +197,8 @@
         "count" : "3"
       } ],
       "smallest" : "2021-10-31T00:00:00.000",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -211,7 +211,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120772,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "112452781",
       "null" : "0",
       "top" : [ {
@@ -276,8 +276,8 @@
         "count" : "1"
       } ],
       "smallest" : "3246536",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -290,7 +290,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120773,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "100915704",
       "null" : "0",
       "top" : [ {
@@ -355,8 +355,8 @@
         "count" : "1"
       } ],
       "smallest" : "2901339",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -369,7 +369,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120774,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "888312",
       "null" : "0",
       "top" : [ {
@@ -434,8 +434,8 @@
         "count" : "1"
       } ],
       "smallest" : "11400",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -448,8 +448,8 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120775,
     "cachedContents" : {
-      "non_null" : "183",
-      "largest" : "370199",
+      "non_null" : "186",
+      "largest" : "403456",
       "null" : "0",
       "top" : [ {
         "item" : "8100",
@@ -513,8 +513,8 @@
         "count" : "1"
       } ],
       "smallest" : "-349288",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -527,7 +527,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120776,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "13315092",
       "null" : "0",
       "top" : [ {
@@ -592,8 +592,8 @@
         "count" : "1"
       } ],
       "smallest" : "-4670473",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -606,7 +606,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120777,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "270381",
       "null" : "0",
       "top" : [ {
@@ -652,6 +652,9 @@
         "item" : "77596",
         "count" : "1"
       }, {
+        "item" : "248547",
+        "count" : "1"
+      }, {
         "item" : "84776",
         "count" : "1"
       }, {
@@ -664,15 +667,12 @@
         "item" : "25292",
         "count" : "1"
       }, {
-        "item" : "125070",
-        "count" : "1"
-      }, {
         "item" : "115084",
         "count" : "1"
       } ],
       "smallest" : "8013",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -685,7 +685,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120778,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "13044711",
       "null" : "0",
       "top" : [ {
@@ -750,8 +750,8 @@
         "count" : "1"
       } ],
       "smallest" : "-4855056",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -764,7 +764,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120779,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "4785425",
       "null" : "0",
       "top" : [ {
@@ -829,8 +829,8 @@
         "count" : "1"
       } ],
       "smallest" : "46466",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -843,10 +843,16 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120780,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "1987392",
       "null" : "0",
       "top" : [ {
+        "item" : "1157416",
+        "count" : "1"
+      }, {
+        "item" : "958714",
+        "count" : "1"
+      }, {
         "item" : "1245890",
         "count" : "1"
       }, {
@@ -877,6 +883,9 @@
         "item" : "1388862",
         "count" : "1"
       }, {
+        "item" : "1326750",
+        "count" : "1"
+      }, {
         "item" : "931470",
         "count" : "1"
       }, {
@@ -895,21 +904,12 @@
         "item" : "480340",
         "count" : "1"
       }, {
-        "item" : "1342713",
-        "count" : "1"
-      }, {
-        "item" : "388277",
-        "count" : "1"
-      }, {
-        "item" : "1571557",
-        "count" : "1"
-      }, {
-        "item" : "958714",
+        "item" : "187012",
         "count" : "1"
       } ],
       "smallest" : "0",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -922,7 +922,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120781,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "11689493",
       "null" : "0",
       "top" : [ {
@@ -987,8 +987,8 @@
         "count" : "1"
       } ],
       "smallest" : "-4855056",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -1001,7 +1001,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140120782,
     "cachedContents" : {
-      "non_null" : "183",
+      "non_null" : "186",
       "largest" : "1607305",
       "null" : "0",
       "top" : [ {
@@ -1053,21 +1053,21 @@
         "item" : "995450",
         "count" : "1"
       }, {
+        "item" : "847692",
+        "count" : "1"
+      }, {
         "item" : "670153",
         "count" : "1"
       }, {
         "item" : "1306172",
         "count" : "1"
       }, {
-        "item" : "683605",
-        "count" : "1"
-      }, {
         "item" : "1023173",
         "count" : "1"
       } ],
       "smallest" : "0",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   }, {
@@ -1082,7 +1082,7 @@
     "cachedContents" : {
       "non_null" : "9",
       "largest" : "9",
-      "null" : "174",
+      "null" : "177",
       "top" : [ {
         "item" : "8",
         "count" : "5"
@@ -1100,8 +1100,8 @@
         "count" : "1"
       } ],
       "smallest" : "10",
-      "count" : "183",
-      "cardinality" : "183"
+      "count" : "186",
+      "cardinality" : "186"
     },
     "format" : { }
   } ],

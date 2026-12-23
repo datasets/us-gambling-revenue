@@ -60,6 +60,7 @@ CT,2026-07,igaming,65347206,,no,Online casino gaming win (before promotional ded
 CT,2026-08,igaming,68681890,,no,Online casino gaming win (before promotional deductions),ct/imqd-at3c.json
 CT,2026-09,igaming,67030722,,no,Online casino gaming win (before promotional deductions),ct/imqd-at3c.json
 CT,2026-10,igaming,77329161,,no,Online casino gaming win (before promotional deductions),ct/imqd-at3c.json
+CT,2026-11,igaming,74966453,,no,Online casino gaming win (before promotional deductions),ct/imqd-at3c.json
 CT,2021-10,sports,4995745,54641474,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
 CT,2021-11,sports,16646348,131729322,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
 CT,2021-12,sports,9243652,150073755,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
@@ -121,6 +122,7 @@ CT,2026-07,sports,15969910,181336139,no,"Sports wagering win, online and retail 
 CT,2026-08,sports,13080180,156480536,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
 CT,2026-09,sports,21598762,246295408,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
 CT,2026-10,sports,27972321,270106072,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
+CT,2026-11,sports,20995565,276999040,no,"Sports wagering win, online and retail (before promotional deductions)",ct/xf6g-659c.json;ct/yb54-t38r.json
 DE,2018-01,casino,27203588,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-2018.html; de/tg-2018.html
 DE,2018-02,casino,31408872,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-2018.html; de/tg-2018.html
 DE,2018-03,casino,33346547,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-2018.html; de/tg-2018.html
@@ -227,6 +229,7 @@ DE,2026-07,casino,38306202,,unknown,Net Proceeds (amount played less amount won)
 DE,2026-08,casino,39230546,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-fy2027.html; de/tg-fy2027.html
 DE,2026-09,casino,36285446,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-fy2027.html; de/tg-fy2027.html
 DE,2026-10,casino,38353415,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-fy2027.html; de/tg-fy2027.html
+DE,2026-11,casino,37894746,,unknown,Net Proceeds (amount played less amount won): video lottery + table games,de/vl-fy2027.html; de/tg-fy2027.html
 DE,2018-01,igaming,177061,,unknown,"Net Gaming Revenue (total, all platforms)",de/ig-2018.html
 DE,2018-02,igaming,217126,,unknown,"Net Gaming Revenue (total, all platforms)",de/ig-2018.html
 DE,2018-03,igaming,167655,,unknown,"Net Gaming Revenue (total, all platforms)",de/ig-2018.html
@@ -333,6 +336,7 @@ DE,2026-07,igaming,13438251,,yes,"Net Gaming Revenue (total, all platforms)",de/
 DE,2026-08,igaming,12966612,,yes,"Net Gaming Revenue (total, all platforms)",de/ig-fy2027.html
 DE,2026-09,igaming,12841811,,yes,"Net Gaming Revenue (total, all platforms)",de/ig-fy2027.html
 DE,2026-10,igaming,13046579,,yes,"Net Gaming Revenue (total, all platforms)",de/ig-fy2027.html
+DE,2026-11,igaming,12497793,,yes,"Net Gaming Revenue (total, all platforms)",de/ig-fy2027.html
 DE,2018-06,sports,1000247,7003725,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-2018.html
 DE,2018-07,sports,527140,8214765,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-2018.html
 DE,2018-08,sports,983051,8018354,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-2018.html
@@ -434,6 +438,7 @@ DE,2026-07,sports,2455012,19114224,unknown,"Amount Played (Sports Sales) less Am
 DE,2026-08,sports,2151650,17157609,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-fy2027.html
 DE,2026-09,sports,4352234,25094395,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-fy2027.html
 DE,2026-10,sports,4565606,26013863,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-fy2027.html
+DE,2026-11,sports,1871606,29110328,unknown,"Amount Played (Sports Sales) less Amount Won, before vendor fees",de/sb-fy2027.html
 IA,2018-01,casino,109912496,,no,Adjusted Gross Revenue (slot + table),ia/gaming-fy-2018.pdf
 IA,2018-02,casino,111817914,,no,Adjusted Gross Revenue (slot + table),ia/gaming-fy-2018.pdf
 IA,2018-03,casino,141942470,,no,Adjusted Gross Revenue (slot + table),ia/gaming-fy-2018.pdf
@@ -540,6 +545,7 @@ IA,2026-07,casino,136112273,,yes,Adjusted Gross Revenue (slot + table),ia/gaming
 IA,2026-08,casino,131367963,,yes,Adjusted Gross Revenue (slot + table),ia/gaming-month-2026-08.pdf
 IA,2026-09,casino,128200306,,yes,Adjusted Gross Revenue (slot + table),ia/gaming-month-2026-09.pdf
 IA,2026-10,casino,132633786,,yes,Adjusted Gross Revenue (slot + table),ia/gaming-month-2026-10.pdf
+IA,2026-11,casino,127281070,,yes,Adjusted Gross Revenue (slot + table),ia/gaming-month-2026-11.pdf
 IA,2019-08,sports,2161807,8576341,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-fy-2020.pdf
 IA,2019-09,sports,4959745,38545352,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-fy-2020.pdf
 IA,2019-10,sports,5658131,46500331,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-fy-2020.pdf
@@ -627,6 +633,7 @@ IA,2026-07,sports,17967445,182761860,unknown,Sports Wagering Net Receipts (handl
 IA,2026-08,sports,17115272,185499357,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-month-2026-08.pdf
 IA,2026-09,sports,23745911,290239048,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-month-2026-09.pdf
 IA,2026-10,sports,28183848,314497745,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-month-2026-10.pdf
+IA,2026-11,sports,15488783,332178811,unknown,Sports Wagering Net Receipts (handle less payouts),ia/sports-month-2026-11.pdf
 IL,2018-01,casino,105176558,,unknown,"Adjusted Gross Receipts (AGR), Totals",il/casino-archive-2018-01.pdf
 IL,2018-02,casino,104454279,,unknown,"Adjusted Gross Receipts (AGR), Totals",il/casino-archive-2018-02.pdf
 IL,2018-03,casino,128398428,,unknown,"Adjusted Gross Receipts (AGR), Totals",il/casino-archive-2018-03.pdf
@@ -733,6 +740,7 @@ IL,2026-07,casino,192662975,,unknown,Total AGR (Table Game AGR + EGD AGR),il/cas
 IL,2026-08,casino,192785343,,unknown,Total AGR (Table Game AGR + EGD AGR),il/casino-2026-08.csv
 IL,2026-09,casino,178171046,,unknown,Total AGR (Table Game AGR + EGD AGR),il/casino-2026-09.csv
 IL,2026-10,casino,182931934,,unknown,Total AGR (Table Game AGR + EGD AGR),il/casino-2026-10.csv
+IL,2026-11,casino,174968095,,unknown,Total AGR (Table Game AGR + EGD AGR),il/casino-2026-11.csv
 IL,2020-03,sports,72028,949713,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2020-03.csv
 IL,2020-04,sports,-216,376,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2020-04.csv
 IL,2020-05,sports,0,0,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2020-05.csv
@@ -812,6 +820,7 @@ IL,2026-06,sports,88404848,1132352651,unknown,Handle minus payouts (Completed Ev
 IL,2026-07,sports,114888330,1051385723,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2026-07.csv
 IL,2026-08,sports,74891486,1021562596,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2026-08.csv
 IL,2026-09,sports,104423219,1419637022,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2026-09.csv
+IL,2026-10,sports,126658369,1574655022,unknown,Handle minus payouts (Completed Events Detail Report),il/sports-detail-2026-10.csv
 IN,2018-01,casino,168596335,,no,"Table Win + EGD/Slot Win (Win, before Free Play)",in/2018-01-Revenue.pdf
 IN,2018-02,casino,170114737,,no,"Table Win + EGD/Slot Win (Win, before Free Play)",in/2018-02-Revenue.pdf
 IN,2018-03,casino,221057413,,no,"Table Win + EGD/Slot Win (Win, before Free Play)",in/2018-03-Revenue.pdf
@@ -1171,112 +1180,113 @@ LA,2026-07,sports,35721432,279483468,no,Net Proceeds plus Promo Deduct. added ba
 LA,2026-08,sports,33768398,272144215,no,Net Proceeds plus Promo Deduct. added back (state's Net Proceeds is after promo deduction),la/fy27_mobile_sb_2026_10.xlsx#FY27; la/fy27_retail_sb_2026_10.xlsx#FY27
 LA,2026-09,sports,44746529,405095626,no,Net Proceeds plus Promo Deduct. added back (state's Net Proceeds is after promo deduction),la/fy27_mobile_sb_2026_10.xlsx#FY27; la/fy27_retail_sb_2026_10.xlsx#FY27
 LA,2026-10,sports,60174081,450250560,no,Net Proceeds plus Promo Deduct. added back (state's Net Proceeds is after promo deduction),la/fy27_mobile_sb_2026_10.xlsx#FY27; la/fy27_retail_sb_2026_10.xlsx#FY27
-MA,2018-01,casino,12493164,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-02,casino,13875608,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-03,casino,15828132,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-04,casino,14594193,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-05,casino,14622782,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-06,casino,14858491,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-07,casino,15149926,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-08,casino,24837160,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-09,casino,41271329,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-10,casino,35768532,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-11,casino,34100177,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2018-12,casino,35673091,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-01,casino,32077169,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-02,casino,34095082,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-03,casino,41621599,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-04,casino,35880146,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-05,casino,37128515,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-06,casino,50286938,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-07,casino,81508934,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-08,casino,85532828,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-09,casino,80755104,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-10,casino,78252869,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-11,casino,78222762,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2019-12,casino,83172953,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-01,casino,80256038,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-02,casino,86075061,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-03,casino,34610197,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-04,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-05,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-06,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-07,casino,45422424,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-08,casino,71022259,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-09,casino,70541635,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-10,casino,68730458,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-11,casino,45446350,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2020-12,casino,49831321,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-01,casino,57606027,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-02,casino,67441216,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-03,casino,83957099,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-04,casino,84632158,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-05,casino,65423272,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-06,casino,84083832,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-07,casino,95714441,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-08,casino,92385100,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-09,casino,88821231,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-10,casino,95981962,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-11,casino,87810200,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2021-12,casino,95668096,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-01,casino,82403366,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-02,casino,85625086,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-03,casino,102085219,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-04,casino,99187669,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-05,casino,90916445,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-06,casino,93170763,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-07,casino,98740547,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-08,casino,92038631,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-09,casino,94355226,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-10,casino,97305369,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-11,casino,92856393,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2022-12,casino,103240719,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-01,casino,96877343,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-02,casino,98003400,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-03,casino,104547847,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-04,casino,101164225,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-05,casino,98701263,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-06,casino,100597839,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-07,casino,98642616,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-08,casino,97925461,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-09,casino,93810183,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-10,casino,96670503,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-11,casino,94526872,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2023-12,casino,103035398,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-01,casino,93540618,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-02,casino,100568672,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-03,casino,111074372,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-04,casino,97498648,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-05,casino,97989042,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-06,casino,96084327,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-07,casino,99470138,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-08,casino,103282648,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-09,casino,92065721,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-10,casino,94226223,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-11,casino,100856137,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2024-12,casino,102167320,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-01,casino,97948230,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-02,casino,93403095,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-03,casino,105100146,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-04,casino,102125040,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-05,casino,105363473,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-06,casino,97680147,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-07,casino,99499485,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-08,casino,105005889,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-09,casino,95693854,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-10,casino,96878539,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-11,casino,98691986,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2025-12,casino,97906805,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-01,casino,96661167,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-02,casino,91999296,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-03,casino,107760281,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-04,casino,100210391,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-05,casino,105876136,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-06,casino,94208668,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-07,casino,98498638,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-08,casino,101918021,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-09,casino,82691743,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
-MA,2026-10,casino,90289333,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-October-2026.pdf; ma/Revenue-MGM-Springfield-October-2026.pdf; ma/Revenue-Plainridge-Park-Casino-October-2026.pdf
+MA,2018-01,casino,12493164,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-02,casino,13875608,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-03,casino,15828132,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-04,casino,14594193,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-05,casino,14622782,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-06,casino,14858491,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-07,casino,15149926,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-08,casino,24837160,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-09,casino,41271329,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-10,casino,35768532,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-11,casino,34100177,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2018-12,casino,35673091,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-01,casino,32077169,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-02,casino,34095082,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-03,casino,41621599,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-04,casino,35880146,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-05,casino,37128515,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-06,casino,50286938,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-07,casino,81508934,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-08,casino,85532828,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-09,casino,80755104,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-10,casino,78252869,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-11,casino,78222762,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2019-12,casino,83172953,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-01,casino,80256038,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-02,casino,86075061,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-03,casino,34610197,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-04,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-05,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-06,casino,0,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-07,casino,45422424,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-08,casino,71022259,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-09,casino,70541635,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-10,casino,68730458,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-11,casino,45446350,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2020-12,casino,49831321,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-01,casino,57606027,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-02,casino,67441216,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-03,casino,83957099,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-04,casino,84632158,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-05,casino,65423272,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-06,casino,84083832,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-07,casino,95714441,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-08,casino,92385100,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-09,casino,88821231,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-10,casino,95981962,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-11,casino,87810200,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2021-12,casino,95668096,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-01,casino,82403366,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-02,casino,85625086,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-03,casino,102085219,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-04,casino,99187669,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-05,casino,90916445,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-06,casino,93170763,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-07,casino,98740547,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-08,casino,92038631,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-09,casino,94355226,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-10,casino,97305369,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-11,casino,92856393,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2022-12,casino,103240719,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-01,casino,96877343,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-02,casino,98003400,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-03,casino,104547847,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-04,casino,101164225,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-05,casino,98701263,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-06,casino,100597839,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-07,casino,98642616,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-08,casino,97925461,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-09,casino,93810183,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-10,casino,96670503,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-11,casino,94526872,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2023-12,casino,103035398,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-01,casino,93540618,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-02,casino,100568672,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-03,casino,111074372,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-04,casino,97498648,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-05,casino,97989042,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-06,casino,96084327,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-07,casino,99470138,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-08,casino,103282648,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-09,casino,92065721,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-10,casino,94226223,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-11,casino,100856137,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2024-12,casino,102167320,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-01,casino,97948230,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-02,casino,93403095,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-03,casino,105100146,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-04,casino,102125040,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-05,casino,105363473,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-06,casino,97680147,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-07,casino,99499485,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-08,casino,105005889,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-09,casino,95693854,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-10,casino,96878539,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-11,casino,98691986,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2025-12,casino,97906805,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-01,casino,96661167,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-02,casino,91999296,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-03,casino,107760281,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-04,casino,100210391,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-05,casino,105876136,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-06,casino,94208668,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-07,casino,98498638,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-08,casino,101918021,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-09,casino,82691743,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-10,casino,90289333,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
+MA,2026-11,casino,95936292,,unknown,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",ma/Revenue-Encore-Boston-Harbor-November-2026.pdf; ma/Revenue-MGM-Springfield-November-2026.pdf; ma/Revenue-Plainridge-Park-Casino-November-2026.pdf
 MA,2023-02,sports,2072672,25726635,no,Accrual Win by Licensee (before promotional deductions),ma/February-Rev-Report.pdf
 MA,2023-03,sports,48289185,568091233,no,Accrual Win by Licensee (before promotional deductions),ma/March-Rev-Report.pdf
 MA,2023-04,sports,60281564,579262823,no,Accrual Win by Licensee (before promotional deductions),ma/April-Rev-Report-Final.pdf
@@ -1322,6 +1332,7 @@ MA,2026-07,sports,67004532,592620418,no,Accrual Win by Licensee (before promotio
 MA,2026-08,sports,48495169,571239181,no,Accrual Win by Licensee (before promotional deductions),ma/MGC-Revenue-Report-August-2026.pdf
 MA,2026-09,sports,72597290,772915225,no,Accrual Win by Licensee (before promotional deductions),ma/MGC-Revenue-Report-September-2026.pdf
 MA,2026-10,sports,75782280,874058037,no,Accrual Win by Licensee (before promotional deductions),ma/MGC-Revenue-Report-October-2026.pdf
+MA,2026-11,sports,63715519,872206713,no,Accrual Win by Licensee (before promotional deductions),ma/MGC-Revenue-Report-November-2026.pdf
 MD,2018-01,casino,127784456,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2018_05_Jan_press_release_slots-TG.pdf
 MD,2018-02,casino,136571280,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2018_05_Feb_press_release_slots-TG-2018.pdf
 MD,2018-03,casino,150073958,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2018_05_March_press_release_slots-TG-2018.pdf
@@ -1428,6 +1439,7 @@ MD,2026-07,casino,157864081,,unknown,Gross Terminal Revenue (VLT slots) + Table 
 MD,2026-08,casino,160007163,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2026_09_August-2026-Casino-Revenue-Worksheets.pdf
 MD,2026-09,casino,151414275,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2026_10_September-2026-Casino-Revenue-Worksheets.pdf
 MD,2026-10,casino,159747206,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2026_11_October-2026-Casino-Revenue-Worksheets.pdf
+MD,2026-11,casino,155504971,,unknown,Gross Terminal Revenue (VLT slots) + Table Game Revenue,md/casino/2026_12_November-2026-Casino-Revenue-Worksheets.pdf
 MD,2021-12,sports,3170001,16552430,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2022_01_Sports-Wagering-Data-December-2021.xlsx
 MD,2022-01,sports,4375316,32530831,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2022_02_January-2022-Sports-Wagering-Revenue-Data.xlsx
 MD,2022-02,sports,955377,25526148,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2022_03_February-2022-Sports-Wagering-Data.xlsx
@@ -1487,6 +1499,7 @@ MD,2026-07,sports,55534596,496407335,no,Handle less Prizes Paid (before Promotio
 MD,2026-08,sports,45254260,465906572,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2026_09_August-2026-Sports-Wagering-Data.xlsx
 MD,2026-09,sports,58454385,652200900,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2026_10_September-2026-Sports-Wagering-Data.xlsx
 MD,2026-10,sports,72435079,710097349,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2026_11_October-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,sports,55241303,728392613,no,Handle less Prizes Paid (before Promotion Play and Other Deductions),md/sports/2026_12_November-2026-Sports-Wagering-Data.xlsx
 MO,2018-01,casino,130886901,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary0118.xls
 MO,2018-02,casino,139658839,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary0218.xls
 MO,2018-03,casino,168387512,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary0318.xls
@@ -1593,6 +1606,7 @@ MO,2026-07,casino,176787700,,unknown,Current Month Adjusted Gross Revenue,mo/cas
 MO,2026-08,casino,171357668,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary0826.xlsx
 MO,2026-09,casino,165074533,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary0926.xlsx
 MO,2026-10,casino,172862051,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary1026.xlsx
+MO,2026-11,casino,157788980,,unknown,Current Month Adjusted Gross Revenue,mo/casino-Summary1126.xlsx
 MO,2025-12,sports,104294565,543039131,no,Total Adjusted Gross Revenue + Free Play + Cost of Promotional Merchandise and Services,mo/sports-detail1225.xlsx
 MO,2026-01,sports,52394170,385138868,no,Total Adjusted Gross Revenue + Free Play + Cost of Promotional Merchandise and Services,mo/sports-detail0126.xlsx
 MO,2026-02,sports,29755562,277005418,no,Total Adjusted Gross Revenue + Free Play + Cost of Promotional Merchandise and Services,mo/sports-detail0226.xlsx

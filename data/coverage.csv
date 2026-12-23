@@ -1,22 +1,22 @@
 state,vertical,first_month,last_month,months,source_measure,promos_deducted
-CT,igaming,2021-10,2026-10,61,Online casino gaming win (before promotional deductions),no
-CT,sports,2021-10,2026-10,61,"Sports wagering win, online and retail (before promotional deductions)",no
-DE,casino,2018-01,2026-10,106,Net Proceeds (amount played less amount won): video lottery + table games,unknown
-DE,igaming,2018-01,2026-10,106,"Net Gaming Revenue (total, all platforms)",yes
-DE,sports,2018-06,2026-10,101,"Amount Played (Sports Sales) less Amount Won, before vendor fees",unknown
-IA,casino,2018-01,2026-10,106,Adjusted Gross Revenue (slot + table),yes
-IA,sports,2019-08,2026-10,87,Sports Wagering Net Receipts (handle less payouts),unknown
-IL,casino,2018-01,2026-10,106,Total AGR (Table Game AGR + EGD AGR),unknown
-IL,sports,2020-03,2026-09,79,Handle minus payouts (Completed Events Detail Report),unknown
+CT,igaming,2021-10,2026-11,62,Online casino gaming win (before promotional deductions),no
+CT,sports,2021-10,2026-11,62,"Sports wagering win, online and retail (before promotional deductions)",no
+DE,casino,2018-01,2026-11,107,Net Proceeds (amount played less amount won): video lottery + table games,unknown
+DE,igaming,2018-01,2026-11,107,"Net Gaming Revenue (total, all platforms)",yes
+DE,sports,2018-06,2026-11,102,"Amount Played (Sports Sales) less Amount Won, before vendor fees",unknown
+IA,casino,2018-01,2026-11,107,Adjusted Gross Revenue (slot + table),yes
+IA,sports,2019-08,2026-11,88,Sports Wagering Net Receipts (handle less payouts),unknown
+IL,casino,2018-01,2026-11,107,Total AGR (Table Game AGR + EGD AGR),unknown
+IL,sports,2020-03,2026-10,80,Handle minus payouts (Completed Events Detail Report),unknown
 IN,casino,2018-01,2026-10,106,"Table Win + EGD/Slot Win (Win, before Free Play)",no
 IN,sports,2019-09,2026-10,86,Sports Wagering Taxable AGR,unknown
 LA,casino,2018-01,2026-10,106,AGR riverboats + GGR land-based + Total AGR racetrack slots (before support deduction),unknown
 LA,sports,2021-10,2026-10,61,Net Proceeds plus Promo Deduct. added back (state's Net Proceeds is after promo deduction),no
-MA,casino,2018-01,2026-10,106,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",unknown
-MA,sports,2023-02,2026-10,45,Accrual Win by Licensee (before promotional deductions),no
-MD,casino,2018-01,2026-10,106,Gross Terminal Revenue (VLT slots) + Table Game Revenue,unknown
-MD,sports,2021-12,2026-10,59,Handle less Prizes Paid (before Promotion Play and Other Deductions),no
-MO,casino,2018-01,2026-10,106,Current Month Adjusted Gross Revenue,unknown
+MA,casino,2018-01,2026-11,107,"Table & Slots GGR (Encore, MGM) + Slot GGR (Plainridge)",unknown
+MA,sports,2023-02,2026-11,46,Accrual Win by Licensee (before promotional deductions),no
+MD,casino,2018-01,2026-11,107,Gross Terminal Revenue (VLT slots) + Table Game Revenue,unknown
+MD,sports,2021-12,2026-11,60,Handle less Prizes Paid (before Promotion Play and Other Deductions),no
+MO,casino,2018-01,2026-11,107,Current Month Adjusted Gross Revenue,unknown
 MO,sports,2025-12,2026-10,11,Total Adjusted Gross Revenue + Free Play + Cost of Promotional Merchandise and Services,no
 MS,casino,2018-01,2026-10,106,Adjusted Gross Gaming Revenue (casinos) less sports Taxable Revenue (sports are included in the casino total),unknown
 MS,sports,2018-11,2026-10,93,Taxable Revenue (retail sports wagering),unknown

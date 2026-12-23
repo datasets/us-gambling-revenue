@@ -9,7 +9,7 @@
   "description" : "Notes:\n(1) Monthly payments are due to the State by the 15th of the following month.\n(2) The operation of the retail sports wagering began on October 25, 2021.\n(3) Monthly resettlements are wagers where the original settled wager result is modified due to an error or change in result of the underlying event.\n(4) Federal Excise Tax is 0.25% of Net Wagers.\n(5) This amount shall only include coupons and credits issued for use for gaming in the state and redeemed in the State of Connecticut.\n(6) Per Public Act 21-23, from October 2021 – September 2022 the promotional deduction is limited to the lesser of 25% of sports wagering Win/Loss, or actual promotional coupons or credits wagered.  From October 2022 – September 2023 this limit drops to 20%, and to 15% thereafter.\n(7) Payment rate is 13.75% of Gross Gaming Revenue.  Monthly Payment is the greater of the calculated Payment or $0 (if calculated Payment is negative).\n(8) The operation of the retail sports wagering location Connecticut Lottery Corp – XL Center “CLC – XL Center” began September 2023.  All payments received for the CLC – XL Center location are transferred to the Hartford Capital Region Development Authority. \n(9) Payments for CT Lottery Corp includes Arooga and all Sportech sports wagering retail locations.",
   "diciBackend" : false,
   "displayType" : "table",
-  "downloadCount" : 4947,
+  "downloadCount" : 5138,
   "hideFromCatalog" : false,
   "hideFromDataJson" : false,
   "licenseId" : "PUBLIC_DOMAIN",
@@ -22,12 +22,12 @@
   "publicationDate" : 1638455728,
   "publicationGroup" : 18519504,
   "publicationStage" : "published",
-  "rowsUpdatedAt" : 1794601580,
-  "rowsUpdatedBy" : "cbjj-a2af",
+  "rowsUpdatedAt" : 1797367437,
+  "rowsUpdatedBy" : "v5fn-ud69",
   "tableId" : 18522084,
   "totalTimesRated" : 0,
-  "viewCount" : 3205,
-  "viewLastModified" : 1794601579,
+  "viewCount" : 3350,
+  "viewLastModified" : 1797367436,
   "viewType" : "tabular",
   "approvals" : [ {
     "reviewedAt" : 1638393897,
@@ -67,19 +67,19 @@
     "renderTypeName" : "text",
     "tableColumnId" : 140147431,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "CT Lottery Corp",
       "null" : "0",
       "top" : [ {
         "item" : "CT Lottery Corp",
-        "count" : "61"
+        "count" : "62"
       }, {
         "item" : "CLC XL Center",
-        "count" : "38"
+        "count" : "39"
       } ],
       "smallest" : "CLC XL Center",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -92,7 +92,7 @@
     "renderTypeName" : "text",
     "tableColumnId" : 140147432,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "2026/27",
       "null" : "0",
       "top" : [ {
@@ -108,15 +108,15 @@
         "item" : "2022/23",
         "count" : "12"
       }, {
+        "item" : "2026/27",
+        "count" : "10"
+      }, {
         "item" : "2021/22",
         "count" : "9"
-      }, {
-        "item" : "2026/27",
-        "count" : "8"
       } ],
       "smallest" : "2021/22",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -129,8 +129,8 @@
     "renderTypeName" : "calendar_date",
     "tableColumnId" : 140147433,
     "cachedContents" : {
-      "non_null" : "99",
-      "largest" : "2026-10-31T00:00:00.000",
+      "non_null" : "101",
+      "largest" : "2026-11-30T00:00:00.000",
       "null" : "0",
       "top" : [ {
         "item" : "2024-08-31T00:00:00.000",
@@ -194,8 +194,8 @@
         "count" : "2"
       } ],
       "smallest" : "2021-10-31T00:00:00.000",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -208,7 +208,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147434,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "12851141",
       "null" : "0",
       "top" : [ {
@@ -273,8 +273,8 @@
         "count" : "1"
       } ],
       "smallest" : "85235",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -287,10 +287,13 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147435,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "12286846",
       "null" : "0",
       "top" : [ {
+        "item" : "7624428",
+        "count" : "1"
+      }, {
         "item" : "6516572",
         "count" : "1"
       }, {
@@ -327,6 +330,9 @@
         "item" : "4835451",
         "count" : "1"
       }, {
+        "item" : "373569",
+        "count" : "1"
+      }, {
         "item" : "10355387",
         "count" : "1"
       }, {
@@ -342,18 +348,12 @@
         "item" : "43604",
         "count" : "1"
       }, {
-        "item" : "260959",
-        "count" : "1"
-      }, {
-        "item" : "8250219",
-        "count" : "1"
-      }, {
-        "item" : "7624428",
+        "item" : "9659277",
         "count" : "1"
       } ],
       "smallest" : "43604",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -366,7 +366,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147436,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "83643",
       "null" : "0",
       "top" : [ {
@@ -431,8 +431,8 @@
         "count" : "1"
       } ],
       "smallest" : "20",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -445,12 +445,12 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147437,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "26321",
       "null" : "0",
       "top" : [ {
         "item" : "0",
-        "count" : "70"
+        "count" : "72"
       }, {
         "item" : "8912",
         "count" : "1"
@@ -510,8 +510,8 @@
         "count" : "1"
       } ],
       "smallest" : "-8894",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -524,10 +524,19 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147438,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "1485432",
       "null" : "0",
       "top" : [ {
+        "item" : "1172728",
+        "count" : "1"
+      }, {
+        "item" : "80189",
+        "count" : "1"
+      }, {
+        "item" : "593521",
+        "count" : "1"
+      }, {
         "item" : "1425375",
         "count" : "1"
       }, {
@@ -541,6 +550,9 @@
         "count" : "1"
       }, {
         "item" : "351569",
+        "count" : "1"
+      }, {
+        "item" : "335927",
         "count" : "1"
       }, {
         "item" : "631143",
@@ -573,24 +585,12 @@
         "item" : "6055",
         "count" : "1"
       }, {
-        "item" : "450470",
-        "count" : "1"
-      }, {
-        "item" : "886744",
-        "count" : "1"
-      }, {
-        "item" : "72139",
-        "count" : "1"
-      }, {
-        "item" : "1021227",
-        "count" : "1"
-      }, {
-        "item" : "593521",
+        "item" : "1485432",
         "count" : "1"
       } ],
-      "smallest" : "-31055",
-      "count" : "99",
-      "cardinality" : "99"
+      "smallest" : "-78027",
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -603,7 +603,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147439,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "32079",
       "null" : "0",
       "top" : [ {
@@ -613,7 +613,22 @@
         "item" : "984",
         "count" : "2"
       }, {
-        "item" : "24412",
+        "item" : "13356",
+        "count" : "1"
+      }, {
+        "item" : "824",
+        "count" : "1"
+      }, {
+        "item" : "1215",
+        "count" : "1"
+      }, {
+        "item" : "770",
+        "count" : "1"
+      }, {
+        "item" : "25824",
+        "count" : "1"
+      }, {
+        "item" : "15889",
         "count" : "1"
       }, {
         "item" : "17130",
@@ -625,16 +640,19 @@
         "item" : "20766",
         "count" : "1"
       }, {
+        "item" : "26338",
+        "count" : "1"
+      }, {
         "item" : "534",
         "count" : "1"
       }, {
-        "item" : "882",
+        "item" : "22556",
         "count" : "1"
       }, {
         "item" : "19316",
         "count" : "1"
       }, {
-        "item" : "15889",
+        "item" : "24412",
         "count" : "1"
       }, {
         "item" : "13769",
@@ -646,30 +664,12 @@
         "item" : "15793",
         "count" : "1"
       }, {
-        "item" : "17858",
-        "count" : "1"
-      }, {
-        "item" : "801",
-        "count" : "1"
-      }, {
-        "item" : "26338",
-        "count" : "1"
-      }, {
-        "item" : "26473",
-        "count" : "1"
-      }, {
-        "item" : "25248",
-        "count" : "1"
-      }, {
-        "item" : "13532",
-        "count" : "1"
-      }, {
-        "item" : "25824",
+        "item" : "22235",
         "count" : "1"
       } ],
       "smallest" : "213",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -682,7 +682,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147440,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "1461010",
       "null" : "0",
       "top" : [ {
@@ -746,9 +746,9 @@
         "item" : "610414",
         "count" : "1"
       } ],
-      "smallest" : "-32173",
-      "count" : "99",
-      "cardinality" : "99"
+      "smallest" : "-78766",
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -761,16 +761,16 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147441,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "0",
       "null" : "0",
       "top" : [ {
         "item" : "0",
-        "count" : "99"
+        "count" : "101"
       } ],
       "smallest" : "0",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -783,16 +783,16 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147442,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "0",
       "null" : "0",
       "top" : [ {
         "item" : "0",
-        "count" : "99"
+        "count" : "101"
       } ],
       "smallest" : "0",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -805,7 +805,7 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147443,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "1461010",
       "null" : "0",
       "top" : [ {
@@ -869,9 +869,9 @@
         "item" : "610414",
         "count" : "1"
       } ],
-      "smallest" : "-32173",
-      "count" : "99",
-      "cardinality" : "99"
+      "smallest" : "-78766",
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   }, {
@@ -884,14 +884,14 @@
     "renderTypeName" : "number",
     "tableColumnId" : 140147444,
     "cachedContents" : {
-      "non_null" : "99",
+      "non_null" : "101",
       "largest" : "200889",
       "null" : "0",
       "top" : [ {
-        "item" : "4793",
-        "count" : "2"
-      }, {
         "item" : "0",
+        "count" : "3"
+      }, {
+        "item" : "4793",
         "count" : "2"
       }, {
         "item" : "5941",
@@ -949,8 +949,8 @@
         "count" : "1"
       } ],
       "smallest" : "0",
-      "count" : "99",
-      "cardinality" : "99"
+      "count" : "101",
+      "cardinality" : "101"
     },
     "format" : { }
   } ],
