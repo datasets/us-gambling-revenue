@@ -32,8 +32,8 @@ import datetime, os, re, time
 from common import archive_dir, get, row, pdftext, money, MONTHS
 STATE = "NJ"
 SOURCES = [
-    {"title": "New Jersey Division of Gaming Enforcement, monthly gaming revenue press releases and statistics (nj.gov)",
-     "path": "https://www.nj.gov/oag/ge/docs/Financials/"},
+    {"title": "New Jersey Division of Gaming Enforcement, monthly gaming revenue press releases and statistics, one PDF per month (nj.gov); October 2026 shown",
+     "path": "https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf"},
 ]
 BASE = "https://www.nj.gov/oag/ge/docs/Financials/PressRelease{y}/{m}{y}.pdf"
 BASE_OLD = "https://www.nj.gov/oag/ge/docs/Financials/PressRel{y}/{m}{y}.pdf"   # folder name used up to 2020
@@ -94,7 +94,8 @@ def read_release(path):
     h = None
     sec = re.search(r"Total (?:Sports Wagering )?Handle Statistics", text)
     if sec:
-        h = re.search(r"Total(?: Sports Wagering Handle| Handle|:)\s+\$?\s*([\d,]+)\s+\$?\s*([\d,]+)", text[sec.end():sec.end() + 1500])
+        # first figure on the Total line; January 2026 prints only the month, with no year-to-date column beside it
+        h = re.search(r"Total(?: Sports Wagering Handle| Handle|:)[ \t]+\$?[ \t]*([\d,]{6,})", text[sec.end():sec.end() + 1500])
     if h:
         handle, hl = money(h.group(1)), "Total Sports Wagering Handle (industry, incl. wagers on future events)"
     elif "SPORTS WAGERING HANDLE" in text:
@@ -143,6 +144,8 @@ def selfcheck():
     assert abs(t20 / 1e6 - 300.6) < 0.2, t20
     # Dec 2018 own release: Sports Wagering Gross Revenue $20.8 million; sports starts 2018-06
     assert round(rows[("2018-12", "sports")]["revenue"] / 1e6, 1) == 20.8 and ("2018-05", "sports") not in rows
+    # January 2026 handle: February's year-to-date handle less February's month
+    assert rows[("2026-01", "sports")]["handle"] == 1_880_826_799 - 846_392_452
     print("NJ selfcheck ok")
 
 if __name__ == "__main__":

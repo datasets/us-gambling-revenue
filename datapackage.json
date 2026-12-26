@@ -122,8 +122,8 @@
       "path": "https://nrgc.nebraska.gov/gaming/reports"
     },
     {
-      "title": "New Jersey Division of Gaming Enforcement, monthly gaming revenue press releases and statistics (nj.gov)",
-      "path": "https://www.nj.gov/oag/ge/docs/Financials/"
+      "title": "New Jersey Division of Gaming Enforcement, monthly gaming revenue press releases and statistics, one PDF per month (nj.gov); October 2026 shown",
+      "path": "https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf"
     },
     {
       "title": "Nevada Gaming Control Board, Gaming Revenue Information (monthly revenue reports)",
@@ -146,8 +146,12 @@
       "path": "https://gaming.ny.gov/statewide-video-gaming-monthly-report-excel"
     },
     {
-      "title": "Ohio Casino Control Commission, Revenue Reports (casino and sports gaming)",
-      "path": "https://casinocontrol.ohio.gov/about/revenue-reports/04-revenue-reports"
+      "title": "Ohio Casino Control Commission, casino revenue report, January to October 2026",
+      "path": "https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Casino/2026_Ohio_Casino_Monthly_Revenue_Report10.pdf"
+    },
+    {
+      "title": "Ohio Casino Control Commission, sports gaming revenue report, January to October 2026",
+      "path": "https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Sports/2026_Sports_Gaming_Revenue_Report10.pdf"
     },
     {
       "title": "Pennsylvania Gaming Control Board, Revenue (monthly reports by game type and fiscal year)",

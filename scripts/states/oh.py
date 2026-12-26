@@ -25,8 +25,10 @@ from common import archive_dir, get, pdftext, money, row, MONTHS
 STATE = "OH"
 B = "https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/"
 SOURCES = [
-    {"title": "Ohio Casino Control Commission, Revenue Reports (casino and sports gaming)",
-     "path": "https://casinocontrol.ohio.gov/about/revenue-reports/04-revenue-reports"},
+    {"title": "Ohio Casino Control Commission, casino revenue report, January to October 2026",
+     "path": "https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Casino/2026_Ohio_Casino_Monthly_Revenue_Report10.pdf"},
+    {"title": "Ohio Casino Control Commission, sports gaming revenue report, January to October 2026",
+     "path": "https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Sports/2026_Sports_Gaming_Revenue_Report10.pdf"},
 ]
 # archive name -> URL (the latest file for each calendar year contains all of that year's months)
 FILES = {

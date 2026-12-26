@@ -2,14 +2,14 @@
 """Builds data/*.csv from archive/ by running each state module's parse(). Fails if a check breaks.
 Usage: python3 scripts/build.py [xx ...] (a subset only prints its rows' checks; it does not write data/).
 Needs openpyxl and poppler's pdftotext. Run from the dataset root."""
-import csv, os, sys
+import csv, datetime, os, sys
 from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch import state_modules
 from common import ROOT, VERTICALS
 
 FIELDS = ["state", "month", "vertical", "revenue", "handle", "promos_deducted", "source_measure", "source_file"]
-LAST_MONTH = "2026-12"  # no row may be later than this (bump each year)
+LAST_MONTH = datetime.date.today().strftime("%Y-%m")  # no row may be later than this
 FIRST_MONTH = "2018-01"  # common start: the year sports betting was legalised outside Nevada
 
 def months_between(a, b):
@@ -87,7 +87,9 @@ if __name__ == "__main__":
     write("data/monthly-totals.csv", ["month", "vertical", "revenue", "states_reporting"],
           [{"month": m, "vertical": v, "revenue": t[0], "states_reporting": t[1]} for (m, v), t in sorted(tot.items())])
     # calendar years: totals by vertical (complete years only) and by state
-    last_full = str(int(max(r["month"] for r in rows)[:4]) - (0 if max(r["month"] for r in rows).endswith("-12") else 1))
+    # a year counts as complete only once every state and type has its December
+    behind = min(max(ms) for ms in by.values())
+    last_full = str(int(behind[:4]) - (0 if behind.endswith("-12") else 1))
     yr = defaultdict(lambda: [0, set()])
     ys = defaultdict(lambda: [0, 0])
     for r in rows:

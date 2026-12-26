@@ -12,7 +12,7 @@ This dataset tracks monthly gambling revenue (roughly, the money bet minus the w
 
 ## Data
 
-- `data/revenue-by-state.csv`: one row per state, month and type, January 2018 to October 2026 (about 3,400 rows). Columns: `state`, `month`, `vertical` (`casino`, `sports` or `igaming`), `revenue` (US dollars), `handle` (sports only: the total amount bet, where reported), `promos_deducted`, `source_measure` (the regulator's own name for the figure) and `source_file` (the archived file it was read from).
+- `data/revenue-by-state.csv`: one row per state, month and type, from January 2018 to the latest month published. Columns: `state`, `month`, `vertical` (`casino`, `sports` or `igaming`), `revenue` (US dollars), `handle` (sports only: the total amount bet, where reported), `promos_deducted`, `source_measure` (the regulator's own name for the figure) and `source_file` (the archived file it was read from).
 - `data/annual-by-state.csv`: the same by calendar year, with the number of months behind each total.
 - `data/annual-totals.csv` and `data/monthly-totals.csv`: sums over the states in the dataset, by type, with the number of states in each sum.
 - `data/coverage.csv`: which months each state and type covers, and what each regulator measures.
@@ -23,13 +23,13 @@ The three types:
 - **sports**: sports betting, in person and online.
 - **igaming**: online casino games (slots, table games and poker). Five states in this dataset allow them: New Jersey, Pennsylvania, Connecticut, Delaware and Rhode Island. Michigan and West Virginia do too but are not in the dataset.
 
-Coverage, January 2018 to the latest month (October 2026 for most):
+First month for each state and type, from January 2018. Most run to the month before the latest update; `data/coverage.csv` has the exact first and last month of each.
 
 | State | Casino | Sports betting | Online casino |
 |---|---|---|---|
 | Connecticut | (tribal only, not reported) | Oct 2021– | Oct 2021– |
 | Delaware | 2018– | Jun 2018– | 2018– |
-| Illinois | 2018– | Mar 2020– (to Sep 2026) | |
+| Illinois | 2018– | Mar 2020– | |
 | Indiana | 2018– | Sep 2019– | |
 | Iowa | 2018– | Aug 2019– | |
 | Louisiana | 2018– | Oct 2021– | |
@@ -37,7 +37,7 @@ Coverage, January 2018 to the latest month (October 2026 for most):
 | Massachusetts | 2018– | Feb 2023– | |
 | Mississippi | 2018– | Nov 2018– (3 months missing) | |
 | Missouri | 2018– | Dec 2025– | |
-| Nebraska | Sep 2022– (to Sep 2026) | Jun 2023– (to Sep 2026) | |
+| Nebraska | Sep 2022– | Jun 2023– | |
 | Nevada | 2018– | 2018– | |
 | New Jersey | 2018– | Jun 2018– | 2018– |
 | New York | 2018– | Jul 2019– | |
