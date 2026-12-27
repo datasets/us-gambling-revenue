@@ -19,7 +19,7 @@ This dataset tracks monthly gambling revenue (roughly, the money bet minus the w
 
 The three types:
 
-- **casino**: land-based casinos and racinos (racetracks with slot machines): slots, table games and poker. It leaves out sports betting, horse racing, lottery, fantasy sports and video gaming machines outside casinos, such as Illinois's and Louisiana's bar and truck-stop terminals.
+- **casino**: land-based casinos and racinos (racetracks with slot machines): slots, table games and poker. It leaves out sports betting, horse racing, lottery, fantasy sports and video gaming machines outside casinos, such as Illinois's and Louisiana's bar and truck-stop terminals. Ohio's figure covers its four casinos but not its racinos.
 - **sports**: sports betting, in person and online.
 - **igaming**: online casino games (slots, table games and poker). Five states in this dataset allow them: New Jersey, Pennsylvania, Connecticut, Delaware and Rhode Island. Michigan and West Virginia do too but are not in the dataset.
 
@@ -27,7 +27,7 @@ First month for each state and type, from January 2018. Most run to the month be
 
 | State | Casino | Sports betting | Online casino |
 |---|---|---|---|
-| Connecticut | (tribal only, not reported) | Oct 2021– | Oct 2021– |
+| Connecticut | (tribal only, not included) | Oct 2021– | Oct 2021– |
 | Delaware | 2018– | Jun 2018– | 2018– |
 | Illinois | 2018– | Mar 2020– | |
 | Indiana | 2018– | Sep 2019– | |
@@ -45,13 +45,13 @@ First month for each state and type, from January 2018. Most run to the month be
 | Ohio | 2018– (four casinos) | Jan 2023– | |
 | Pennsylvania | 2018– | Nov 2018– | Jul 2019– |
 | Rhode Island | 2018– | Nov 2018– | Mar 2024– |
-| Virginia | (not yet) | Jan 2021– | |
+| Virginia | (open since 2022, not included) | Jan 2021– | |
 
 Months when casinos were closed by pandemic orders in spring 2020 are 0 or close to it (Nevada reported about $3 million in each of April and May 2020).
 
 ## Caveats
 
-- **Not every state is here.** Michigan, Colorado, West Virginia, Maine, Tennessee, Arizona, New Hampshire and Kansas sports betting are missing because their regulators' websites refuse automated downloads; Kentucky, Washington DC and some smaller markets have no report we could find. Michigan is a large market for all three types. Tribal casinos are not included anywhere: tribes do not report revenue to the states. So the totals here are for the 19 states, not the US. For comparison, the American Gaming Association [puts](https://www.americangaming.org/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion/) US commercial gaming revenue, all states, at $78.7 billion in 2025.
+- **Not every state is here.** Michigan, Colorado, West Virginia, Maine, Tennessee, Arizona, New Hampshire and Kansas sports betting are missing because their regulators' websites refuse automated downloads; Kentucky, Washington DC and some smaller markets have no report we could find. Michigan is a large market for all three types. Tribal casinos are not included anywhere, not even the two in Connecticut, whose slot machine revenue the state does publish. Virginia's casinos, open since 2022, are not included either. So the totals here are for the 19 states, not the US. For comparison, the American Gaming Association [puts](https://www.americangaming.org/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion/) US commercial gaming revenue, all states, at $78.7 billion in 2025.
 - **States measure revenue differently.** The figure is roughly money bet minus winnings paid everywhere, but regulators differ on what else is subtracted first: free bets and promotional credits, and in a few states federal excise tax or other adjustments (Virginia and Missouri sports betting). We take the figure before promotions where the regulator reports it; `promos_deducted` says which basis each row uses (`no`, `yes` or `unknown` where the regulator does not say). Promotions can be large: in October 2026 Ohio's sports betting revenue was about $130 million before promotions and $98 million after. Compare states with care.
 - **Some figures were derived.** Where a regulator reports revenue after promotions and prints the promotions separately, we added them back (Louisiana, Ohio, Missouri and Virginia sports betting; Pennsylvania and New York casino free play). Mississippi's casino total includes sports betting, so we subtracted the sports figure; in six months with no sports report (August to October 2018, March 2021, August 2022 and October 2024) the casino figure still includes sports. Nevada's casino figure is total gaming win minus sports and race books, and includes a small amount of online poker. `source_measure` records each adjustment.
 - **Totals grow partly because states join.** Until mid-2018 full sports betting was legal only in Nevada (Delaware had allowed multi-game bets on NFL football since 2009); the other 18 states in this dataset have added it since. The `states_reporting` column shows how many states are in each total.
